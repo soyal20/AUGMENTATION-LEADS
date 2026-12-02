@@ -1,5 +1,5 @@
 # ☕ HiringCafe — US Embedded Engineering Lead Roles
-*Last updated: 2026-12-01 11:52 UTC*
+*Last updated: 2026-12-02 19:08 UTC*
 
 **0 new role(s)** since last run · 18 total in last 30d
 
