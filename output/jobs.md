@@ -1,4 +1,4 @@
 # 🏛 Fresh US Embedded Engineering Lead Job Listings (All 50 States + Washington DC · United States Only)
-*Last updated: 2026-12-06 11:51 UTC*
+*Last updated: 2026-12-07 13:19 UTC*
 
 **0 role(s) posted in the last 24 hours**
