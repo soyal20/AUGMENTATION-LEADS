@@ -1,5 +1,5 @@
 # 🔎 Google Jobs — US Embedded Engineering Lead Roles
-*Last updated: 2026-12-06 04:30 UTC*
+*Last updated: 2026-12-07 04:41 UTC*
 
 **0 new role(s)** since last run · 2 total in last 24h
 
