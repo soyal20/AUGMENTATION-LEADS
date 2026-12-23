@@ -1,1403 +1,1608 @@
 # 🟦 Indeed — US Embedded Engineering Lead Roles
-*Last updated: 2026-12-22 10:54 UTC*
+*Last updated: 2026-12-23 07:59 UTC*
 
-**212 new role(s)** since last run · 212 total in last 24h
+**252 new role(s)** since last run · 264 total in last 24h
 
-### [Senior Embedded Software Engineer](https://www.indeed.com/viewjob?jk=aa18319130d49dc9) — Falcata
+### [Senior Principal Embedded Systems Engineer](https://www.indeed.com/viewjob?jk=0d27f26847466019) — BAE Systems USA
 - 📍 **Location:** Huntsville, AL, USA
+- 💰 **Salary:** $121k–$205k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-22
+- 🕒 **Posted:** 2026-12-23
 
-### [Electrical Engineer Hardware Lead](https://www.indeed.com/viewjob?jk=f019fcbdfa896b3f) — SAIC
+### [Embedded Firmware Engineer-BIOS/UEFI](https://www.indeed.com/viewjob?jk=c8d6a37126399d0b) — The KPM Group
 - 📍 **Location:** Huntsville, AL, USA
-- 💰 **Salary:** $140k–$180k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-22
-
-### [Systems Engineer III](https://www.indeed.com/viewjob?jk=ee336c192dcddeda) — Global Technical Systems
-- 📍 **Location:** Huntsville, AL, USA
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-22
-
-### [Cellular Systems Engineer](https://www.indeed.com/viewjob?jk=2e25531d29fca09d) — Amentum
-- 📍 **Location:** Huntsville, AL, USA
-- 💰 **Salary:** $150k–$160k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Senior Systems Engineer, USAF](https://www.indeed.com/viewjob?jk=4a0c1d0c21edef00) — Anduril
-- 📍 **Location:** Huntsville, AL, USA
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Hardware Engineer II](https://www.indeed.com/viewjob?jk=a773614463ee3994) — Honeywell Aerospace
-- 📍 **Location:** Phoenix, AZ, USA
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Firmware Engineer - Human Interface Devices](https://www.indeed.com/viewjob?jk=6c07904839068b77) — Apple
-- 📍 **Location:** San Diego, CA, USA
-- 💰 **Salary:** $142k–$263k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-22
-
-### [Senior Software Engineer- Qualcomm/ Android/ Power & Thermal](https://www.indeed.com/viewjob?jk=97594116d8288704) — Sigma Group
-- 📍 **Location:** San Francisco Bay Area, CA, USA
-- 💰 **Salary:** $140k–$200k/yr
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-22
-
-### [Staff Intergration & Test Software Engineer, Infotainment](https://www.indeed.com/viewjob?jk=d13253484fc751c8) — Rivian and Volkswagen Group Technologies
-- 📍 **Location:** Palo Alto, CA, USA
-- 💰 **Salary:** $186k–$256k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-22
-
-### [Firmware Engineer](https://www.indeed.com/viewjob?jk=506ca32352c983b7) — Littelfuse
-- 📍 **Location:** Highland, CA, USA
-- 💰 **Salary:** $67k–$100k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-22
-
-### [Robotics Software Engineer](https://www.indeed.com/viewjob?jk=4c9ddc876e32f444) — Premier Global Links
-- 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $140k–$230k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-22
-
-### [Principal Electrical Engineer Firmware](https://www.indeed.com/viewjob?jk=6598d2aa294dabcb) — Raytheon
-- 📍 **Location:** Goleta, CA, USA
-- 💰 **Salary:** $118k–$225k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-22
-
-### [Embedded Software Engineer in Test (HIL)](https://www.indeed.com/viewjob?jk=dae20317bce659e4) — LYTE
-- 📍 **Location:** Sunnyvale, CA, USA
-- 💰 **Salary:** $130k–$170k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Staff Electrical Engineer](https://www.indeed.com/viewjob?jk=a9bb5a92dcd6bf8d) — iota Biosciences
-- 📍 **Location:** Alameda, CA, USA
-- 💰 **Salary:** $105–$135/hr
-- **Work mode:** On-site
-- **Job type:** contract
-- 🕒 **Posted:** 2026-12-21
-
-### [Electrical Engineer, Manufacturing Test](https://www.indeed.com/viewjob?jk=059cc4ab46b80ac0) — Anduril
-- 📍 **Location:** Costa Mesa, CA, USA
-- 💰 **Salary:** $132k–$175k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-22
-
-### [Hardware Engineer, Infrastructure](https://www.indeed.com/viewjob?jk=b498634b1ab4f9ba) — Meta
-- 📍 **Location:** Menlo Park, CA, USA
-- 💰 **Salary:** $144k–$204k/yr
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-22
-
-### [Senior Optical Hardware Engineer](https://www.indeed.com/viewjob?jk=cb1a5ab9fe9d1b41) — Hewlett Packard Enterprise | HPE
-- 📍 **Location:** Sunnyvale, CA, USA
-- 💰 **Salary:** $140k–$285k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-22
-
-### [Manager, Software Engineering - Emulation](https://www.indeed.com/viewjob?jk=be437c873f67f463) — Intuitive (Intuitive Surgical)
-- 📍 **Location:** Sunnyvale, CA, USA
-- 💰 **Salary:** $174k–$295k/yr
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-22
-
-### [Sr. Technical Program Manager – Server Hardware Engineering, AWS Mainstream Compute](https://www.indeed.com/viewjob?jk=d8b1b9c0d7d4af1d) — Amazon.com
-- 📍 **Location:** Cupertino, CA, USA
-- 💰 **Salary:** $149k–$231k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-22
-
-### [Firmware Engineer](https://www.indeed.com/viewjob?jk=76f2007a100f2d13) — Figure
-- 📍 **Location:** San Jose, CA, USA
-- 💰 **Salary:** $160k–$250k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Software Engineer](https://www.indeed.com/viewjob?jk=7588abcae204a98d) — Bright Machines
-- 📍 **Location:** San Francisco, CA, USA
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-22
-
-### [Staff Software Engineer](https://www.indeed.com/viewjob?jk=1c9231a227e89849) — Intuitive (Intuitive Surgical)
-- 📍 **Location:** Sunnyvale, CA, USA
-- 💰 **Salary:** $190k–$322k/yr
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-22
-
-### [Staff Software Engineer, Strategic Defense](https://www.indeed.com/viewjob?jk=ceb305776c8ceabc) — Anduril
-- 📍 **Location:** Costa Mesa, CA, USA
-- 💰 **Salary:** $220k–$292k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-22
-
-### [Operations Systems Engineer, Level I – M2020](https://www.indeed.com/viewjob?jk=5bbb6e4d2c3786ad) — NASA Jet Propulsion Laboratory
-- 📍 **Location:** Pasadena, CA, USA
-- 💰 **Salary:** $99k–$119k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Senior Manufacturing Software Engineer](https://www.indeed.com/viewjob?jk=1bd6f5723452fdfb) — Intuitive
-- 📍 **Location:** Sunnyvale, CA, USA
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Systems Engineer](https://www.indeed.com/viewjob?jk=eda3645088d83573) — GRVTY
-- 📍 **Location:** Ventura, CA, USA
-- 💰 **Salary:** $170k–$220k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Software Engineer III, Home Infrastructure](https://www.indeed.com/viewjob?jk=e1ca0799815b4135) — Google
-- 📍 **Location:** Los Angeles, CA, USA
-- 💰 **Salary:** $147k–$210k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-22
-
-### [Software Engineer 2](https://www.indeed.com/viewjob?jk=a15033a6f643ddd3) — Hewlett Packard Enterprise | HPE
-- 📍 **Location:** Sunnyvale, CA, USA
-- 💰 **Salary:** $108k–$218k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-22
-
-### [Senior Electrical Engineer - High Voltage & Low Noise Hardware Development](https://www.indeed.com/viewjob?jk=5121a34d69661e23) — KLA
-- 📍 **Location:** Milpitas, CA, USA
-- 💰 **Salary:** $141k–$240k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-22
-
-### [Staff Hardware Engineer, Climate and Energy](https://www.indeed.com/viewjob?jk=8b16695d60f52fa7) — Google
-- 📍 **Location:** Alameda, CA, USA
-- 💰 **Salary:** $188k–$274k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Junior Electrical Engineer](https://www.indeed.com/viewjob?jk=8496067dc9e105bc) — GreenXT
-- 📍 **Location:** San Diego, CA, USA
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-21
-
-### [Software Engineer](https://www.indeed.com/viewjob?jk=7cb47781e0a9cdbd) — Anduril
-- 📍 **Location:** Costa Mesa, CA, USA
-- 💰 **Salary:** $167k–$222k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Senior Software Test Automation Engineer, OTA](https://www.indeed.com/viewjob?jk=80a898e8366dd929) — Ford Motor Company
-- 📍 **Location:** Palo Alto, CA, USA
-- 💰 **Salary:** $139k–$233k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Software Engineer, Control Plane](https://www.indeed.com/viewjob?jk=aaad2807fdc47ada) — Google
-- 📍 **Location:** Sunnyvale, CA, USA
-- 💰 **Salary:** $147k–$210k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Computer Systems Engineer](https://www.indeed.com/viewjob?jk=06a05e4d19a8d938) — Moon Innovation Technologies
-- 📍 **Location:** Glendale, CA, USA
-- 💰 **Salary:** $172k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Software Engineer I](https://www.indeed.com/viewjob?jk=55d92518a7952480) — Everlaw
-- 📍 **Location:** Oakland, CA, USA
-- 💰 **Salary:** $140k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-22
-
-### [Software Engineer, New College Graduate,](https://www.indeed.com/viewjob?jk=f94a98950015bb31) — Teradyne
-- 📍 **Location:** Agoura Hills, CA, USA
-- 💰 **Salary:** $80k–$127k/yr
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-21
-
-### [ELECTRICAL ENGINEER](https://www.indeed.com/viewjob?jk=c3ef5ef6c13444e1) — DEPARTMENT OF WATER RESOURCES
-- 📍 **Location:** CA, USA
-- 💰 **Salary:** $6488–$9296/mo
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Electrical Engineer](https://www.indeed.com/viewjob?jk=19bc1da9730067cb) — Applied Materials
-- 📍 **Location:** Santa Clara, CA, USA
-- 💰 **Salary:** $147k–$202k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Embedded Software Developer, Avionics](https://www.indeed.com/viewjob?jk=bc2bd3ba7ae4b541) — General Atomics
-- 📍 **Location:** Poway, CA, USA
-- 💰 **Salary:** $84k–$141k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-22
-
-### [Director, Software Engineering (Carbon)](https://www.indeed.com/viewjob?jk=3daca0b907ab3cce) — Anduril
-- 📍 **Location:** San Diego, CA, USA
-- 💰 **Salary:** $260k–$345k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Software Engineer 3](https://www.indeed.com/viewjob?jk=18b4029ae25fb8c7) — Onto Innovation
-- 📍 **Location:** Milpitas, CA, USA
-- 💰 **Salary:** $108k–$162k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-22
-
-### [Staff Computational Software Engineer](https://www.indeed.com/viewjob?jk=ad9e653653747286) — Murata America
-- 📍 **Location:** San Mateo, CA, USA
-- 💰 **Salary:** $120k–$250k/yr
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-22
-
-### [Service NPI Systems Engineer](https://www.indeed.com/viewjob?jk=b9e87d31e78e2182) — Onto Innovation
-- 📍 **Location:** Milpitas, CA, USA
-- 💰 **Salary:** $66k–$100k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-22
-
-### [SCADA Automation Engineer](https://www.indeed.com/viewjob?jk=1c702e24a26ad4c3) — Schweitzer Engineering Laboratories
-- 📍 **Location:** Irvine, CA, USA
-- 💰 **Salary:** $108k–$162k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Software Engineer](https://www.indeed.com/viewjob?jk=225993a0567be110) — Trimble
-- 📍 **Location:** Westminster, CO, USA
-- 💰 **Salary:** $78k–$108k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-22
-
-### [Software Engineer III, Product Cybersecurity](https://www.indeed.com/viewjob?jk=e886eff611c7bd7b) — Sierra Space
-- 📍 **Location:** Centennial, CO, USA
-- 💰 **Salary:** $130k–$178k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-22
-
-### [Aerospace Systems Engineer (Early Career to Senior)](https://www.indeed.com/viewjob?jk=8b17a2ae828bcc8d) — Voyager Technologies, Inc.
-- 📍 **Location:** Littleton, CO, USA
-- 💰 **Salary:** $70k–$155k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Aerospace Systems Engineer II](https://www.indeed.com/viewjob?jk=41b7d16b1a6412dd) — Blue Origin
-- 📍 **Location:** Denver, CO, USA
-- 💰 **Salary:** $91k–$127k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Supervisory Electrical Engineer](https://www.indeed.com/viewjob?jk=654a005f21c1e3f9) — US Western Area Power Administration
-- 📍 **Location:** Lakewood, CO, USA
-- 💰 **Salary:** $147k–$182k/yr
-- **Work mode:** On-site
-- **Job type:** parttime, fulltime
-- 🕒 **Posted:** 2026-12-22
-
-### [Senior Industrial Automation & Controls Engineer](https://www.indeed.com/viewjob?jk=e03138de9e15c589) — Voyager Technologies, Inc.
-- 📍 **Location:** Penrose, CO, USA
-- 💰 **Salary:** $115k–$140k/yr
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-21
-
-### [Senior Systems Engineering & Integration Engineer](https://www.indeed.com/viewjob?jk=7df9460db23e1515) — Auria
-- 📍 **Location:** Colorado Springs, CO, USA
-- 💰 **Salary:** $125k–$140k/yr
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-22
-
-### [Staff Systems Engineer, Payload Engineering](https://www.indeed.com/viewjob?jk=9f09de216d1e7bde) — Relativity Space
-- 📍 **Location:** Denver, CO, USA
-- 💰 **Salary:** $164k–$246k/yr
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-21
-
-### [26-126: Linux Storage Administrator & Systems Engineer](https://www.indeed.com/viewjob?jk=0d5b52ec824ec7c8) — Colorado State University
-- 📍 **Location:** Fort Collins, CO, USA
-- 💰 **Salary:** $64k–$90k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [IBM iSeries Senior Systems Engineer](https://www.indeed.com/viewjob?jk=06300e9606bec591) — Colorado Judicial Branch
-- 📍 **Location:** Denver, CO, USA
-- 💰 **Salary:** $97k–$140k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Software Engineer Principal – Full Stack Developer](https://www.indeed.com/viewjob?jk=651d19b86b6d67b9) — BAE Systems USA
-- 📍 **Location:** Broomfield, CO, USA
-- 💰 **Salary:** $118k–$201k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-22
-
-### [Software Engineer Senior – Full Stack Developer](https://www.indeed.com/viewjob?jk=5db882c7df7cc9b2) — BAE Systems USA
-- 📍 **Location:** Broomfield, CO, USA
-- 💰 **Salary:** $97k–$165k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-22
-
-### [Systems Engineer II – Manufacturing Execution](https://www.indeed.com/viewjob?jk=df61a2d9372315a6) — BAE Systems USA
-- 📍 **Location:** Westminster, CO, USA
-- 💰 **Salary:** $79k–$135k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Lead Systems Engineering Technician](https://www.indeed.com/viewjob?jk=4206ca75eb96cf5e) — Leonardo DRS
-- 📍 **Location:** Groton, CT, USA
-- 💰 **Salary:** $35–$50/hr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Manager, Software Engineering](https://www.indeed.com/viewjob?jk=18f88026c47d4b8f) — CooperCompanies
-- 📍 **Location:** Trumbull, CT, USA
-- 💰 **Salary:** $130k–$155k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-22
-
-### [Systems Engineer 2](https://www.indeed.com/viewjob?jk=0c7442b367a30c8a) — Hologic
-- 📍 **Location:** Newark, DE, USA
-- 💰 **Salary:** $78k–$122k/yr
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-21
-
-### [Hardware Systems Engineer](https://www.indeed.com/viewjob?jk=cfb59d2e8a45e498) — Sidus Space
-- 📍 **Location:** Cape Canaveral, FL, USA
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-22
-
-### [Senior Firmware Engineer](https://www.indeed.com/viewjob?jk=260aa701318b91ee) — Smart Charging Technologies LLC
-- 📍 **Location:** Oviedo, FL, USA
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Automation Engineer](https://www.indeed.com/viewjob?jk=5e2cdf5f66cf8d67) — JLL
-- 📍 **Location:** Jacksonville, FL, USA
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-22
-
-### [Payload Systems Engineer](https://www.indeed.com/viewjob?jk=80a60bc20935e726) — Sidus Space
-- 📍 **Location:** Cape Canaveral, FL, USA
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-22
-
-### [Satellite Systems Engineer](https://www.indeed.com/viewjob?jk=5932018790cff903) — Sidus Space
-- 📍 **Location:** Cape Canaveral, FL, USA
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Model Based Systems Engineer](https://www.indeed.com/viewjob?jk=983dd3e764f4a73f) — SAIC
-- 📍 **Location:** FL, USA
-- 💰 **Salary:** $140k–$180k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-22
-
-### [Cloud infrastructure Systems Engineer](https://www.indeed.com/viewjob?jk=1d74028bc2a51f9e) — ICP Group
-- 📍 **Location:** Tampa, FL, USA
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-22
-
-### [Principal Software Engineer](https://www.indeed.com/viewjob?jk=f4818bc7be680260) — Walt Disney Attractions Technology LLC
-- 📍 **Location:** Orlando, FL, USA
-- 💰 **Salary:** $180k–$241k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-22
-
-### [Senior Electrical Engineer](https://www.indeed.com/viewjob?jk=c5a6bc21a1c166e5) — The Walt Disney Company
-- 📍 **Location:** Lake Buena Vista, FL, USA
-- 💰 **Salary:** $102k–$136k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Embedded Linux Software Engineer](https://www.indeed.com/viewjob?jk=78e49ff6d91ad637) — DMAero, LLC
-- 📍 **Location:** Warner Robins, GA, USA
-- 💰 **Salary:** $60k–$81k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Electrical Engineer](https://www.indeed.com/viewjob?jk=c4790c524ceba327) — Toyo Tire NA
-- 📍 **Location:** White, GA, USA
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-22
-
-### [Automation Engineer](https://www.indeed.com/viewjob?jk=39be88e858084b7b) — The Home Depot
-- 📍 **Location:** Atlanta, GA, USA
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-21
-
-### [Software Engineer](https://www.indeed.com/viewjob?jk=590300e29653ccd5) — Regions Financial
-- 📍 **Location:** Atlanta, GA, USA
-- 💰 **Salary:** $88k–$118k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-22
-
-### [Software Engineer](https://www.indeed.com/viewjob?jk=139be0135187e9e5) — Textron Specialized Vehicles
-- 📍 **Location:** Cartersville, GA, USA
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-22
-
-### [Sr Software Engineer](https://www.indeed.com/viewjob?jk=e15d008e62d325ac) — SPX Technologies
-- 📍 **Location:** Elk Grove Village, IL, USA
-- 💰 **Salary:** $108k–$150k/yr
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-21
-
-### [Embedded Software Engineering Specialist](https://www.indeed.com/viewjob?jk=3477ad56795c1e35) — Caterpillar
-- 📍 **Location:** Mossville, IL, USA
-- 💰 **Salary:** $128k–$193k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Software Engineer I](https://www.indeed.com/viewjob?jk=4959ce611023fd99) — SEI Investments
-- 📍 **Location:** Chicago, IL, USA
-- 💰 **Salary:** $75k–$85k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Senior Automation Engineer](https://www.indeed.com/viewjob?jk=5cb428e33137c36f) — JLL
-- 📍 **Location:** Matteson, IL, USA
 - 💰 **Salary:** $110k–$130k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-22
 
-### [Electrical Engineer](https://www.indeed.com/viewjob?jk=6c8cf3e0db120e84) — Premium Guard Incorporated
-- 📍 **Location:** Albion, IL, USA
-- 💰 **Salary:** $90k–$115k/yr
+### [Software Engineer Staff - Clearance Required](https://www.indeed.com/viewjob?jk=1e0149c7f3c815ee) — Lockheed Martin
+- 📍 **Location:** Huntsville, AL, USA
+- 💰 **Salary:** $121k–$224k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-22
 
-### [QA Automation Engineer](https://www.indeed.com/viewjob?jk=905103ead592291c) — Itron
-- 📍 **Location:** Chicago, IL, USA
+### [Software Engineer](https://www.indeed.com/viewjob?jk=d0f3120e0e01d396) — Quest Defense
+- 📍 **Location:** Huntsville, AL, USA
+- 💰 **Salary:** $120k–$160k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Software Engineer Senior - Clearance Required](https://www.indeed.com/viewjob?jk=9e46f5aefcf81024) — Lockheed Martin
+- 📍 **Location:** Huntsville, AL, USA
+- 💰 **Salary:** $98k–$182k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-22
 
-### [Electrical Engineer - Security Devices](https://www.indeed.com/viewjob?jk=c7420ac6763d255e) — UL Solutions
-- 📍 **Location:** Northbrook, IL, USA
-- 💰 **Salary:** $70k–$85k/yr
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-21
-
-### [Automation Engineer Robotic "ONSITE Hamilton, IN"](https://www.indeed.com/viewjob?jk=70b2d1c5866ce7f7) — Triton Metal Products
-- 📍 **Location:** Hamilton, IN, USA
+### [Software Engineering Manager (R&D and IAMD)](https://www.indeed.com/viewjob?jk=6cdaee9610e693d6) — Boeing
+- 📍 **Location:** Huntsville, AL, USA
+- 💰 **Salary:** $198k–$268k/yr
 - **Work mode:** On-site
 - 🕒 **Posted:** 2026-12-22
 
-### [Automation Engineer](https://www.indeed.com/viewjob?jk=a8385d920e9b38f5) — Verista
-- 📍 **Location:** Fishers, IN, USA
-- 💰 **Salary:** $90k–$120k/yr
+### [Senior Hardware Design Engineer](https://www.indeed.com/viewjob?jk=6ba946601593d8b3) — The KPM Group
+- 📍 **Location:** Huntsville, AL, USA
+- 💰 **Salary:** $150k–$170k/yr
 - **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-21
+- 🕒 **Posted:** 2026-12-22
 
-### [Staff Linux Platform Engineer](https://www.indeed.com/viewjob?jk=1e2f1ad497a1c3d9) — Shield
-- 📍 **Location:** Overland Park, KS, USA
-- 💰 **Salary:** $176k–$215k/yr
+### [Systems Engineer – Requirements Development](https://www.indeed.com/viewjob?jk=70aaa28867dd0360) — BAE Systems USA
+- 📍 **Location:** Huntsville, AL, USA
+- 💰 **Salary:** $119k–$201k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-22
 
-### [Software Engineer](https://www.indeed.com/viewjob?jk=f6c769a52624b71d) — Bright Machines
-- 📍 **Location:** Florence, KY, USA
+### [Software Systems Engineer](https://www.indeed.com/viewjob?jk=b5005fb06781d85d) — Leidos
+- 📍 **Location:** Huntsville, AL, USA
+- 💰 **Salary:** $90k–$162k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-22
 
-### [Automation Engineer](https://www.indeed.com/viewjob?jk=1e94d4f4f6006bca) — Amazon.com
-- 📍 **Location:** Erlanger, KY, USA
-- 💰 **Salary:** $90k–$112k/yr
+### [Systems Engineer](https://www.indeed.com/viewjob?jk=cd8e9a677ed4eaf9) — Amentum
+- 📍 **Location:** Huntsville, AL, USA
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-22
 
-### [Flight Controls Engineer - Hunt Valley, MD](https://www.indeed.com/viewjob?jk=ab1f4272096feaf9) — Bell Textron Inc.
-- 📍 **Location:** Hunt Valley, MD, USA
-- 💰 **Salary:** $75k–$139k/yr
+### [Systems Engineer - MBSE](https://www.indeed.com/viewjob?jk=a59e2fb384c97270) — Quest Defense
+- 📍 **Location:** Huntsville, AL, USA
+- 💰 **Salary:** $120k–$180k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Electrical Engineering Technician / Calibrator](https://www.indeed.com/viewjob?jk=e85edc12fe19dc8f) — IronMountain Solutions
+- 📍 **Location:** Huntsville, AL, USA
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-22
 
-### [Senior Embedded Software Engineer](https://www.indeed.com/viewjob?jk=af4c3738b8315450) — Thales
-- 📍 **Location:** Clarksburg, MD, USA
-- 💰 **Salary:** $130k–$166k/yr
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-21
-
-### [ISSO/Systems Engineer](https://www.indeed.com/viewjob?jk=2ef4111fa28dd8cf) — Red Arch Solutions
-- 📍 **Location:** Annapolis Junction, MD, USA
-- 💰 **Salary:** $125k–$135k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Appian Developer (Software Engineer IV)](https://www.indeed.com/viewjob?jk=4f21099f4deabb1c) — Johns Hopkins Health System
-- 📍 **Location:** Hanover, MD, USA
-- 💰 **Salary:** $51.31–$89.80/hr
+### [Junior Systems Engineer – Reliability & Mission Assurance](https://www.indeed.com/viewjob?jk=b0d0d9916d3e3713) — Leidos
+- 📍 **Location:** Huntsville, AL, USA
+- 💰 **Salary:** $72k–$129k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-22
 
-### [Systems Engineer - Goddard Space Flight](https://www.indeed.com/viewjob?jk=0528df1c16a13e4e) — Analytical Mechanics Associates, Inc.
-- 📍 **Location:** Greenbelt, MD, USA
-- 💰 **Salary:** $55.29–$74.52/hr
+### [Software Engineer](https://www.indeed.com/viewjob?jk=91d480124f6c5375) — Quest Defense
+- 📍 **Location:** Tucson, AZ, USA
+- 💰 **Salary:** $120k–$160k/yr
 - **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-21
+- 🕒 **Posted:** 2026-12-22
 
-### [High-Voltage RF Electronics Engineer - Goddard Space Flight](https://www.indeed.com/viewjob?jk=6b9f700a68692f78) — Analytical Mechanics Associates, Inc.
-- 📍 **Location:** Greenbelt, MD, USA
-- 💰 **Salary:** $60.10–$81.73/hr
+### [Software Engineer - Avionics Data Network](https://www.indeed.com/viewjob?jk=53a163b783c88393) — Real Time Consulting, LLC
+- 📍 **Location:** Phoenix, AZ, USA
 - **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-21
+- 🕒 **Posted:** 2026-12-22
 
-### [Software Engineer Level 2 -FFPP-8990](https://www.indeed.com/viewjob?jk=efb0b4e1be6dc7c9) — Onyx Point, Inc.
-- 📍 **Location:** Hanover, MD, USA
-- 💰 **Salary:** $78k–$250k/yr
+### [Software Engineer - Avionics Display Applications](https://www.indeed.com/viewjob?jk=bacdbead8e094e8c) — Real Time Consulting, LLC
+- 📍 **Location:** Phoenix, AZ, USA
 - **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
+- 🕒 **Posted:** 2026-12-22
 
-### [Software Engineer, Associate (Engineer Software 1)](https://www.indeed.com/viewjob?jk=bdf033e29f679617) — HII
-- 📍 **Location:** Columbia, MD, USA
-- 💰 **Salary:** $72k–$98k/yr
+### [Software Engineer - Next Generation FMS Flight Planning](https://www.indeed.com/viewjob?jk=1f1702690e1fb90b) — Real Time Consulting, LLC
+- 📍 **Location:** Phoenix, AZ, USA
 - **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
+- 🕒 **Posted:** 2026-12-22
 
-### [Systems Engineer - E2](https://www.indeed.com/viewjob?jk=82c02a09463c3304) — Lockheed Martin
-- 📍 **Location:** Elkridge, MD, USA
-- 💰 **Salary:** $79k–$147k/yr
+### [Space/Satellite Applications Systems and Software Engineers](https://www.indeed.com/viewjob?jk=8e2160fe41f977c4) — Real Time Consulting, LLC
+- 📍 **Location:** Phoenix, AZ, USA
 - **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
+- 🕒 **Posted:** 2026-12-22
 
-### [Senior Controls Engineer](https://www.indeed.com/viewjob?jk=6b89901ca4cbd057) — Wunderlich-Malec
-- 📍 **Location:** Columbia, MD, USA
-- 💰 **Salary:** $115k–$160k/yr
+### [Software Engineer - Avionics Network Switch](https://www.indeed.com/viewjob?jk=50a2669954f98ed3) — Real Time Consulting, LLC
+- 📍 **Location:** Phoenix, AZ, USA
 - **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
+- 🕒 **Posted:** 2026-12-22
 
-### [Controls Engineer](https://www.indeed.com/viewjob?jk=71b234a29e495108) — Wunderlich-Malec
-- 📍 **Location:** Columbia, MD, USA
-- 💰 **Salary:** $88k–$125k/yr
+### [UAS Systems and Software Engineers](https://www.indeed.com/viewjob?jk=6db090dd6bd06c35) — Real Time Consulting, LLC
+- 📍 **Location:** Phoenix, AZ, USA
 - **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
+- 🕒 **Posted:** 2026-12-22
 
-### [Senior Electrical Engineer](https://www.indeed.com/viewjob?jk=8b5988a8cda0126b) — Vulcan Materials Company
-- 📍 **Location:** Havre de Grace, MD, USA
-- 💰 **Salary:** $91k–$137k/yr
+### [Software Engineer - Aircraft Surveillance Systems](https://www.indeed.com/viewjob?jk=f72d1a4aee02ac5e) — Real Time Consulting, LLC
+- 📍 **Location:** Phoenix, AZ, USA
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Software Engineer - Avionics Systems](https://www.indeed.com/viewjob?jk=820c97e76e16e1bb) — Real Time Consulting, LLC
+- 📍 **Location:** Phoenix, AZ, USA
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Software Engineer -DO-178/DO-330 Tool Qualification](https://www.indeed.com/viewjob?jk=087efc13d740cbf6) — Real Time Consulting, LLC
+- 📍 **Location:** Phoenix, AZ, USA
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Lead Firmware & FPGA Engineer - Aircraft Surveillance Products](https://www.indeed.com/viewjob?jk=fc4a5b48087d3178) — Real Time Consulting, LLC
+- 📍 **Location:** Phoenix, AZ, USA
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Systems Engineer - Avionics Network Switch](https://www.indeed.com/viewjob?jk=088bfae56f683eea) — Real Time Consulting, LLC
+- 📍 **Location:** Phoenix, AZ, USA
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Systems Engineer - Aircraft State](https://www.indeed.com/viewjob?jk=55305c803d9e4752) — Real Time Consulting, LLC
+- 📍 **Location:** Phoenix, AZ, USA
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Sr. Software Engineering Functional Lead - Avionics](https://www.indeed.com/viewjob?jk=c0dbb81e47b702ee) — Real Time Consulting, LLC
+- 📍 **Location:** Phoenix, AZ, USA
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Systems Engineer - Aircraft Surveillance Systems](https://www.indeed.com/viewjob?jk=c7f2cc83a6462a61) — Real Time Consulting, LLC
+- 📍 **Location:** Phoenix, AZ, USA
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Systems Engineer - Avionics Display Applications](https://www.indeed.com/viewjob?jk=529815a39e4d9475) — Real Time Consulting, LLC
+- 📍 **Location:** Phoenix, AZ, USA
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Systems Engineer - Automatic Flight Controls](https://www.indeed.com/viewjob?jk=a2a8703f91eab339) — Real Time Consulting, LLC
+- 📍 **Location:** Phoenix, AZ, USA
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Lead Systems Engineer - Integrated Avionics Systems](https://www.indeed.com/viewjob?jk=31dc22fe4cbd6ba3) — Real Time Consulting, LLC
+- 📍 **Location:** Phoenix, AZ, USA
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Sr. Advanced Systems Engineer - Displays and Touch Screen Controllers](https://www.indeed.com/viewjob?jk=1a681caa7ccd20b4) — Real Time Consulting, LLC
+- 📍 **Location:** Phoenix, AZ, USA
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Embedded Systems Validation Engineer](https://www.indeed.com/viewjob?jk=b2665fe0d312a6f6) — CoreKinect
+- 📍 **Location:** Chandler, AZ, USA
+- 💰 **Salary:** $90k–$125k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-22
 
-### [Software Engineer - Platform](https://www.indeed.com/viewjob?jk=2f9931851b30f349) — Symbotic
-- 📍 **Location:** Wilmington, MA, USA
-- 💰 **Salary:** $93k–$136k/yr
+### [Advanced Hardware Engineer](https://www.indeed.com/viewjob?jk=f16b462108067171) — Honeywell Aerospace
+- 📍 **Location:** Phoenix, AZ, USA
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-22
 
-### [Embedded Firmware/Software Engineer – Laboratory Automation](https://www.indeed.com/viewjob?jk=42369e84e42a81aa) — Agilent Technologies
-- 📍 **Location:** Lexington, MA, USA
-- 💰 **Salary:** $128k–$199k/yr
+### [Integration & Test Electrical Engineer - Level 2 or 3](https://www.indeed.com/viewjob?jk=955bc8794761b129) — Northrop Grumman
+- 📍 **Location:** Chandler, AZ, USA
+- 💰 **Salary:** $82k–$152k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Electrical Engineer II - Sustaining Engineer](https://www.indeed.com/viewjob?jk=74aeea786131a2ce) — Rocket Lab USA
+- 📍 **Location:** Phoenix, AZ, USA
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Electrical Engineer II - Responsible Engineer](https://www.indeed.com/viewjob?jk=1b30451866045bd0) — Rocket Lab USA
+- 📍 **Location:** Phoenix, AZ, USA
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Systems Engineer - MBSE](https://www.indeed.com/viewjob?jk=f36a754c90b494a4) — Quest Defense
+- 📍 **Location:** Phoenix, AZ, USA
+- 💰 **Salary:** $120k–$180k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Lead Systems Engineer – Advanced Manufacturing & Automation](https://www.indeed.com/viewjob?jk=789428631ddafbfa) — The KPM Group
+- 📍 **Location:** Goodyear, AZ, USA
+- 💰 **Salary:** $110k–$120k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Software Engineer, Membership Experience](https://www.indeed.com/viewjob?jk=95f7e202d372edb0) — Chime
+- 📍 **Location:** San Francisco, CA, USA
+- 💰 **Salary:** $133k–$184k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-23
+
+### [Engineering Applications Software Engineer IV](https://www.indeed.com/viewjob?jk=02160aa1c317d2d7) — Trinzic
+- 📍 **Location:** Pasadena, CA, USA
+- 💰 **Salary:** $160k–$240k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-23
+
+### [Firmware Engineer](https://www.indeed.com/viewjob?jk=89b762fbd3e8dc24) — Pocket
+- 📍 **Location:** San Francisco, CA, USA
+- 💰 **Salary:** $160k–$250k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-22
 
-### [Software Engineer, AI & Digital Finance](https://www.indeed.com/viewjob?jk=18bf42800adbe5c1) — Moderna
-- 📍 **Location:** Cambridge, MA, USA
-- 💰 **Salary:** $109k–$175k/yr
+### [Senior Space Embedded Software Engineer, Re-Entry Vehicles](https://www.indeed.com/viewjob?jk=b52e76dc1e472e6a) — Varda Space Industries
+- 📍 **Location:** El Segundo, CA, USA
+- 💰 **Salary:** $169k–$216k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Software Engineer](https://www.indeed.com/viewjob?jk=a12bc96af119a1dd) — Teradyne
+- 📍 **Location:** Agoura Hills, CA, USA
+- 💰 **Salary:** $80k–$127k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Senior Embedded Software Engineer](https://www.indeed.com/viewjob?jk=af19cf659bc9d16f) — The KPM Group
+- 📍 **Location:** Los Angeles, CA, USA
+- 💰 **Salary:** $135k–$200k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-22
 
-### [Embedded Firmware Engineer](https://www.indeed.com/viewjob?jk=3f96400eb970b169) — the LEGO Group
-- 📍 **Location:** Boston, MA, USA
-- 💰 **Salary:** $96k–$144k/yr
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-21
-
-### [Principal Firmware Engineer](https://www.indeed.com/viewjob?jk=e532d3111d0f5501) — SharkNinja
-- 📍 **Location:** Needham, MA, USA
-- 💰 **Salary:** $156k–$185k/yr
+### [Servo Controls Engineer III - (E3)](https://www.indeed.com/viewjob?jk=7c95aa5ccb88e4d3) — Applied Materials
+- 📍 **Location:** Santa Clara, CA, USA
+- 💰 **Salary:** $124k–$171k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
+- 🕒 **Posted:** 2026-12-22
 
-### [Staff Systems Engineer](https://www.indeed.com/viewjob?jk=6fc931b3fccdd5ed) — Analog Devices
-- 📍 **Location:** Wilmington, MA, USA
-- 💰 **Salary:** $131k–$190k/yr
+### [Sr QA Automation Engineer](https://www.indeed.com/viewjob?jk=92669b90150ca7ed) — Lytx
+- 📍 **Location:** San Diego, CA, USA
+- 💰 **Salary:** $145k–$184k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
+- 🕒 **Posted:** 2026-12-22
 
-### [Cyber RF Hardware Engineer](https://www.indeed.com/viewjob?jk=162c85bcd224f6d0) — STR
-- 📍 **Location:** Woburn, MA, USA
-- 💰 **Salary:** $110k–$151k/yr
+### [Software Engineer - Satellite Operations](https://www.indeed.com/viewjob?jk=b2dcadf65a337e17) — Aleut Management Services
+- 📍 **Location:** Point Mugu NAWC, CA, USA
+- 💰 **Salary:** $100k–$120k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
+- 🕒 **Posted:** 2026-12-22
 
-### [Lead Electrical Engineer](https://www.indeed.com/viewjob?jk=0dc845e9d673ce34) — Analog Devices
-- 📍 **Location:** Wilmington, MA, USA
-- 💰 **Salary:** $135k–$202k/yr
+### [Software Engineer – Telemetry Tracking & Command (Level 3 or 4) AHT](https://www.indeed.com/viewjob?jk=c765802e455bcdab) — Northrop Grumman
+- 📍 **Location:** Redondo Beach, CA, USA
+- 💰 **Salary:** $118k–$221k/yr
 - **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
+- 🕒 **Posted:** 2026-12-22
 
-### [Senior/Principal Mechatronics Engineer](https://www.indeed.com/viewjob?jk=dd1b31413fa1acc9) — Berkshire Grey
-- 📍 **Location:** Bedford, MA, USA
+### [Senior Software Engineer](https://www.indeed.com/viewjob?jk=f62fa052d1f2f8c8) — The KPM Group
+- 📍 **Location:** San Diego, CA, USA
 - 💰 **Salary:** $120k–$185k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
+- 🕒 **Posted:** 2026-12-22
 
-### [Sustaining Hardware Engineer, Imaging](https://www.indeed.com/viewjob?jk=aa239074aaa0887c) — Anduril
-- 📍 **Location:** Waltham, MA, USA
-- 💰 **Salary:** $167k–$222k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Simulation Software Engineer – Robotics Platform](https://www.indeed.com/viewjob?jk=fbabf4beb3744565) — Pickle Robot Company
-- 📍 **Location:** Charlestown, MA, USA
-- 💰 **Salary:** $134k–$174k/yr
+### [Senior Product Software Engineer](https://www.indeed.com/viewjob?jk=532c6e05ed7e99ae) — Disney Entertainment & Sports LLC
+- 📍 **Location:** Santa Monica, CA, USA
+- 💰 **Salary:** $144k–$202k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-22
 
-### [Senior Manager, Software Engineering](https://www.indeed.com/viewjob?jk=8be6e1e7bb4e2a59) — Onto Innovation
-- 📍 **Location:** Wilmington, MA, USA
-- 💰 **Salary:** $144k–$216k/yr
+### [Senior Space Flight Software Engineer, Re-Entry Vehicles](https://www.indeed.com/viewjob?jk=aeca645610dbbfda) — Varda Space Industries
+- 📍 **Location:** Hawthorne, CA, USA
+- 💰 **Salary:** $169k–$216k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Systems Engineer Staff](https://www.indeed.com/viewjob?jk=3cc4424c133c0692) — Lockheed Martin
+- 📍 **Location:** Sunnyvale, CA, USA
+- 💰 **Salary:** $136k–$252k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-22
 
-### [Software Engineer, Core Systems & Platform Services](https://www.indeed.com/viewjob?jk=50405e5867ebae5f) — Symbotic
-- 📍 **Location:** Wilmington, MA, USA
-- 💰 **Salary:** $93k–$136k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Senior Electrical Engineer, DeepMind](https://www.indeed.com/viewjob?jk=82dcc132edc54756) — DeepMind
-- 📍 **Location:** Cambridge, MA, USA
-- 💰 **Salary:** $159k–$230k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Electrical Controls Engineer](https://www.indeed.com/viewjob?jk=837d086b7b4a7145) — LT Staffing Inc
-- 📍 **Location:** Shrewsbury, MA, USA
-- 💰 **Salary:** $95k–$110k/yr
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-21
-
-### [Staff Systems Engineer](https://www.indeed.com/viewjob?jk=855fd6dbca872570) — Onto Innovation
-- 📍 **Location:** Wilmington, MA, USA
-- 💰 **Salary:** $130k–$194k/yr
+### [Electrical Engineer – Initiation Systems Group](https://www.indeed.com/viewjob?jk=2f12252c882d2168) — Lawrence Livermore National Laboratory
+- 📍 **Location:** Livermore, CA, USA
+- 💰 **Salary:** $146k–$223k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-22
 
-### [Electrical Engineering Lead](https://www.indeed.com/viewjob?jk=74d9c3553c08d5fc) — Textron Systems
-- 📍 **Location:** Wilmington, MA, USA
-- 💰 **Salary:** $150k–$230k/yr
+### [Control Systems Engineer (PLC Focus)](https://www.indeed.com/viewjob?jk=6f16de35e9d4e82b) — The KPM Group
+- 📍 **Location:** Long Beach, CA, USA
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Senior Staff Software Engineer, Storage DPU](https://www.indeed.com/viewjob?jk=30b3d588309266d5) — CRUSOE
+- 📍 **Location:** San Francisco, CA, USA
+- 💰 **Salary:** $245k–$290k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-23
+
+### [Senior Hardware Engineer (Product / Systems)](https://www.indeed.com/viewjob?jk=687e69e522323b23) — Becoming
+- 📍 **Location:** San Francisco, CA, USA
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-22
 
-### [Infrastructure Automation Engineer](https://www.indeed.com/viewjob?jk=cd975dc472417cde) — oneZero Financial Systems
-- 📍 **Location:** Somerville, MA, USA
-- 💰 **Salary:** $150k–$215k/yr
+### [Senior Space Embedded Software Engineer, Re-Entry Vehicles](https://www.indeed.com/viewjob?jk=be8f2a020ddb2766) — Varda Space Industries
+- 📍 **Location:** Los Angeles, CA, USA
+- 💰 **Salary:** $169k–$216k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Systems Engineer IV](https://www.indeed.com/viewjob?jk=3cf4cf6151eb0ceb) — Trinzic
+- 📍 **Location:** Pasadena, CA, USA
+- 💰 **Salary:** $157k–$236k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
+- 🕒 **Posted:** 2026-12-23
 
-### [Sr. Electrical Engineer - Sustaining](https://www.indeed.com/viewjob?jk=6edda3ef49bd32da) — Zoll Medical Corporation
-- 📍 **Location:** Chelmsford, MA, USA
-- 💰 **Salary:** $108k–$135k/yr
+### [Senior Software Engineer, AI Enablement](https://www.indeed.com/viewjob?jk=af6c957f8b76673f) — Brain Corp
+- 📍 **Location:** San Diego, CA, USA
+- 💰 **Salary:** $171k–$214k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-23
+
+### [Managing Staff, Software Engineering](https://www.indeed.com/viewjob?jk=944d659e2bf04d35) — Intuitive (Intuitive Surgical)
+- 📍 **Location:** Sunnyvale, CA, USA
+- 💰 **Salary:** $190k–$322k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-23
+
+### [Senior Software Engineer (Full Stack)](https://www.indeed.com/viewjob?jk=159e5b4f43862d1a) — Becoming
+- 📍 **Location:** San Francisco, CA, USA
+- 💰 **Salary:** $120k–$200k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-23
+
+### [Guidance and Control Systems Engineer V](https://www.indeed.com/viewjob?jk=4e9c7cd82694fbe8) — NASA Jet Propulsion Laboratory
+- 📍 **Location:** Pasadena, CA, USA
+- 💰 **Salary:** $217k–$268k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
+- 🕒 **Posted:** 2026-12-22
 
-### [Senior Model-Based Systems Engineer](https://www.indeed.com/viewjob?jk=013da1003cb0de91) — STR
-- 📍 **Location:** Woburn, MA, USA
-- 💰 **Salary:** $138k–$190k/yr
+### [Senior Software Engineer – Enterprise Agentic AI Platform](https://www.indeed.com/viewjob?jk=72fed5200331c595) — Bosch
+- 📍 **Location:** Sunnyvale, CA, USA
+- 💰 **Salary:** $175k–$195k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
+- 🕒 **Posted:** 2026-12-22
 
-### [Senior Electrical Engineer](https://www.indeed.com/viewjob?jk=2aedfda93057d822) — WB Engineers + Consultants
-- 📍 **Location:** Boston, MA, USA
+### [Software Engineer - Spatial Computing](https://www.indeed.com/viewjob?jk=9740622ff82cf87b) — Meta
+- 📍 **Location:** Menlo Park, CA, USA
+- 💰 **Salary:** $184k–$257k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Guidance and Control Systems Engineer IV](https://www.indeed.com/viewjob?jk=48e1aa447682f0bb) — NASA Jet Propulsion Laboratory
+- 📍 **Location:** Pasadena, CA, USA
+- 💰 **Salary:** $178k–$223k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Automation Engineer](https://www.indeed.com/viewjob?jk=fde6cae099e37216) — Howmet Aerospace
+- 📍 **Location:** Carson, CA, USA
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Lead Microscopy Hardware Engineer, Automation](https://www.indeed.com/viewjob?jk=9527bfd1093a2959) — insitro.com
+- 📍 **Location:** South San Francisco, CA, USA
+- 💰 **Salary:** $147k–$156k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-23
+
+### [Systems Engineer III](https://www.indeed.com/viewjob?jk=000c11628f409cc9) — KARL STORZ
+- 📍 **Location:** Goleta, CA, USA
+- 💰 **Salary:** $122k–$159k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-23
+
+### [Software Engineer, Retail Systems](https://www.indeed.com/viewjob?jk=318513ab332302be) — SKIMS
+- 📍 **Location:** Los Angeles, CA, USA
+- 💰 **Salary:** $145k–$165k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Electrical Engineer II - Sustaining Engineer](https://www.indeed.com/viewjob?jk=7f8183d03bb54fcb) — Rocket Lab USA
+- 📍 **Location:** Long Beach, CA, USA
+- 💰 **Salary:** $108k–$162k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Automation Engineer](https://www.indeed.com/viewjob?jk=15a24ea2d2a4dbbc) — C&W Services
+- 📍 **Location:** Spring Valley, CA, USA
+- 💰 **Salary:** $104k–$122k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Electrical Engineer II - Responsible Engineer](https://www.indeed.com/viewjob?jk=1b8076a305db667f) — Rocket Lab USA
+- 📍 **Location:** Long Beach, CA, USA
+- 💰 **Salary:** $108k–$162k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Software Engineer - Device Management & Partners, CoreOS](https://www.indeed.com/viewjob?jk=1abef2d56329cc26) — Apple
+- 📍 **Location:** San Diego, CA, USA
+- 💰 **Salary:** $142k–$263k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-23
+
+### [Software Engineer](https://www.indeed.com/viewjob?jk=a384330b6cf4e6e3) — ATOMICA
+- 📍 **Location:** Goleta, CA, USA
+- 💰 **Salary:** $130k–$180k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-23
+
+### [Principal Software Engineer, Compute](https://www.indeed.com/viewjob?jk=17f1ef0d7327be2f) — CRUSOE
+- 📍 **Location:** San Francisco, CA, USA
+- 💰 **Salary:** $285k–$335k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-23
+
+### [Video Security Systems Engineer](https://www.indeed.com/viewjob?jk=07780806cda92670) — OAKLAND HOUSING AUTHORITY
+- 📍 **Location:** Oakland, CA, USA
+- 💰 **Salary:** $130k–$144k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-23
+
+### [Electrical Engineer (Site)](https://www.indeed.com/viewjob?jk=0370b4b4d81fc662) — Forge Atomics Inc.
+- 📍 **Location:** El Segundo, CA, USA
+- 💰 **Salary:** $115k–$150k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-23
+
+### [Senior Systems Engineer](https://www.indeed.com/viewjob?jk=4371f476d07c73a1) — Onto Innovation
+- 📍 **Location:** Milpitas, CA, USA
+- 💰 **Salary:** $128k–$192k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-23
+
+### [Avionics Test Software Engineer (All Levels)](https://www.indeed.com/viewjob?jk=abc7e9b905832670) — Impulse Space
+- 📍 **Location:** Redondo Beach, CA, USA
+- 💰 **Salary:** $110k–$150k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Sr. Principal / Principal Software Engineer – VDI](https://www.indeed.com/viewjob?jk=ca26474bc391c633) — Northrop Grumman
+- 📍 **Location:** San Diego, CA, USA
+- 💰 **Salary:** $102k–$221k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Senior Embedded Engineer](https://www.indeed.com/viewjob?jk=db40536611bd2a6c) — Metron Farnier
+- 📍 **Location:** Louisville, CO, USA
+- 💰 **Salary:** $150k–$200k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Software Engineer](https://www.indeed.com/viewjob?jk=2a9ab7e899917873) — Quest Defense
+- 📍 **Location:** Boulder, CO, USA
 - 💰 **Salary:** $120k–$160k/yr
 - **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
+- 🕒 **Posted:** 2026-12-22
 
-### [Design Engineer IV (Hardware Engineer)](https://www.indeed.com/viewjob?jk=a7a3be7751bba361) — Sumitomo Electric Industries
-- 📍 **Location:** Farmington Hills, MI, USA
+### [Controls Engineer III - BNS - Core Systems And Components](https://www.indeed.com/viewjob?jk=f0abf70e29216f30) — Blue Origin
+- 📍 **Location:** Longmont, CO, USA
+- 💰 **Salary:** $120k–$168k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-22
 
-### [Lead Systems Engineer](https://www.indeed.com/viewjob?jk=57c7a380fb06e9ec) — Strattec Security Corporation
-- 📍 **Location:** Auburn Hills, MI, USA
+### [Sr. Aerospace Systems Engineer](https://www.indeed.com/viewjob?jk=d13cbf77b1df9a88) — Voyager Technologies, Inc.
+- 📍 **Location:** Littleton, CO, USA
+- 💰 **Salary:** $70k–$155k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Senior Firmware Engineer](https://www.indeed.com/viewjob?jk=4209a2754d87c336) — Barber-Nichols Inc.
+- 📍 **Location:** Arvada, CO, USA
+- 💰 **Salary:** $130k–$165k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Electrical Engineer - 1762](https://www.indeed.com/viewjob?jk=397e453b9b0e6691) — SARA Inc
+- 📍 **Location:** Colorado Springs, CO, USA
+- 💰 **Salary:** $75k–$105k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
+- 🕒 **Posted:** 2026-12-23
 
-### [Principal Hardware Engineer](https://www.indeed.com/viewjob?jk=6f45d2bcfa314072) — Tennant Company
-- 📍 **Location:** Golden Valley, MN, USA
-- 💰 **Salary:** $114k–$176k/yr
+### [Senior Software Engineer, Systems Architecture — Battlespace Awareness](https://www.indeed.com/viewjob?jk=89852dc287090d14) — Anduril
+- 📍 **Location:** Broomfield, CO, USA
+- 💰 **Salary:** $165k–$219k/yr
 - **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-21
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-23
 
-### [Senior Electrical Engineer](https://www.indeed.com/viewjob?jk=cd04aec9630b25d0) — Beacon EmbeddedWorks
-- 📍 **Location:** Eden Prairie, MN, USA
-- 💰 **Salary:** $100k/yr
+### [Power Electronics Engineer - 1751](https://www.indeed.com/viewjob?jk=05b74f7511a8b0ab) — SARA Inc
+- 📍 **Location:** Colorado Springs, CO, USA
+- 💰 **Salary:** $140k–$190k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-23
+
+### [Systems Engineer](https://www.indeed.com/viewjob?jk=362405f0fa0f07d7) — Parsons
+- 📍 **Location:** Aurora, CO, USA
+- 💰 **Salary:** $112k–$196k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-23
+
+### [Systems Engineer - UAV](https://www.indeed.com/viewjob?jk=0d04c04acc96138f) — ThinkOrbital
+- 📍 **Location:** Boulder, CO, USA
+- 💰 **Salary:** $110k–$149k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-23
+
+### [Director of Systems Engineering - ThinkXT](https://www.indeed.com/viewjob?jk=76944368b4a655fd) — ThinkOrbital
+- 📍 **Location:** Boulder, CO, USA
+- 💰 **Salary:** $184k–$286k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-23
+
+### [Staff Systems Engineer (Quantum Computing)](https://www.indeed.com/viewjob?jk=db2a9a16bc1ab893) — Infleqtion
+- 📍 **Location:** Louisville, CO, USA
+- 💰 **Salary:** $201k–$280k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-22
 
-### [Senior Systems Engineer](https://www.indeed.com/viewjob?jk=b0eba87fb71d6c4f) — Banner Engineering
-- 📍 **Location:** Minneapolis, MN, USA
-- 💰 **Salary:** $101k–$142k/yr
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-21
-
-### [Software Engineer](https://www.indeed.com/viewjob?jk=7b2080c2851d359b) — Winmark Corporation
-- 📍 **Location:** Plymouth, MN, USA
-- 💰 **Salary:** $100k–$140k/yr
+### [Staff Platform Engineer](https://www.indeed.com/viewjob?jk=0375829d4ff40c59) — DDN
+- 📍 **Location:** Denver, CO, USA
+- 💰 **Salary:** $160k–$180k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-22
 
-### [Sr Electrical Engineer I](https://www.indeed.com/viewjob?jk=aa397ea697e991a5) — Starkey
-- 📍 **Location:** Eden Prairie, MN, USA
-- 💰 **Salary:** $94k–$131k/yr
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-22
-
-### [Software Engineer II](https://www.indeed.com/viewjob?jk=d72911c71bd83649) — Honeywell Aerospace
-- 📍 **Location:** Minneapolis, MN, USA
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Power Systems Automation Engineer](https://www.indeed.com/viewjob?jk=d0e5e36ed8ddeebf) — Schweitzer Engineering Laboratories
-- 📍 **Location:** Plymouth, MN, USA
-- 💰 **Salary:** $90k–$145k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Senior Software Engineer](https://www.indeed.com/viewjob?jk=53da6cdbea27de55) — Solventum
-- 📍 **Location:** Eagan, MN, USA
-- 💰 **Salary:** $106k–$146k/yr
+### [Associate Mechatronics Engineer](https://www.indeed.com/viewjob?jk=850669f80bd580f3) — Moog, Inc
+- 📍 **Location:** Arvada, CO, USA
+- 💰 **Salary:** $80k–$100k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-22
 
-### [Senior Software Engineer](https://www.indeed.com/viewjob?jk=c774271469181d1e) — Solventum
-- 📍 **Location:** Eagan, MN, USA
-- 💰 **Salary:** $124k–$170k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Sr. Electrical Engineer](https://www.indeed.com/viewjob?jk=f23a74e9fce3ed01) — Stratus Team LLC
-- 📍 **Location:** Mendota Heights, MN, USA
-- 💰 **Salary:** $120k–$140k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Systems Engineer(Power Platform & M365)](https://www.indeed.com/viewjob?jk=280bc2ddf7907c4c) — JE Dunn Construction
-- 📍 **Location:** Kansas City, MO, USA
+### [Systems Engineer - MBSE](https://www.indeed.com/viewjob?jk=c8e83b9cbcd7bbb9) — Quest Defense
+- 📍 **Location:** Denver, CO, USA
+- 💰 **Salary:** $120k–$180k/yr
 - **Work mode:** On-site
 - 🕒 **Posted:** 2026-12-22
 
-### [Senior Software Engineer, Full Stack - Anesthesiology](https://www.indeed.com/viewjob?jk=bc1be55ce567e09e) — Washington University in St. Louis
-- 📍 **Location:** St. Louis, MO, USA
-- 💰 **Salary:** $75k–$129k/yr
+### [Software Engineering Mgr - L5](https://www.indeed.com/viewjob?jk=c2073e7915d56061) — Lockheed Martin
+- 📍 **Location:** Highlands Ranch, CO, USA
+- 💰 **Salary:** $167k–$310k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-22
 
-### [Controls Engineer](https://www.indeed.com/viewjob?jk=7a882fa8bfde1d02) — Texwrap Packaging Systems
-- 📍 **Location:** Washington, MO, USA
+### [Senior Software Engineer](https://www.indeed.com/viewjob?jk=021171f4646071c3) — Caliola Engineering, LLC
+- 📍 **Location:** Colorado Springs, CO, USA
+- 💰 **Salary:** $135k–$165k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
+- 🕒 **Posted:** 2026-12-23
 
-### [Lead Software Engineer - Data and Payments Platform](https://www.indeed.com/viewjob?jk=6aae4a53376f35ba) — JPMorganChase
-- 📍 **Location:** Jersey City, NJ, USA
-- 💰 **Salary:** $157k–$215k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-22
-
-### [Power Electronics Engineer](https://www.indeed.com/viewjob?jk=05200fa7a1f354d9) — Magna-Power Electronics
-- 📍 **Location:** Flemington, NJ, USA
-- 💰 **Salary:** $135k–$155k/yr
+### [Senior Firmware Equipment Engineer](https://www.indeed.com/viewjob?jk=e96f1b5126e362ab) — BCE Holding
+- 📍 **Location:** Torrington, CT, USA
+- 💰 **Salary:** $107k–$154k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-22
 
-### [Senior Hardware Engineer](https://www.indeed.com/viewjob?jk=bf2bb318eb9d3811) — Chefman
-- 📍 **Location:** Mahwah, NJ, USA
-- 💰 **Salary:** $140k–$160k/yr
+### [Controls Engineer - Multiple Openings](https://www.indeed.com/viewjob?jk=5d23edafcfe23ad6) — The KPM Group
+- 📍 **Location:** Pawcatuck, CT, USA
+- 💰 **Salary:** $75k–$120k/yr
 - **Work mode:** On-site
 - 🕒 **Posted:** 2026-12-22
 
-### [Model Based Systems Engineer](https://www.indeed.com/viewjob?jk=df255565155c4407) — SAIC
-- 📍 **Location:** Lakehurst, NJ, USA
-- 💰 **Salary:** $140k–$180k/yr
+### [Sr. Software Engineer (MERN, AWS)](https://www.indeed.com/viewjob?jk=6314b5effbd5891c) — Travelers
+- 📍 **Location:** Hartford, CT, USA
+- 💰 **Salary:** $143k–$236k/yr
 - **Work mode:** On-site
-- **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-22
 
-### [Senior Controls Engineer](https://www.indeed.com/viewjob?jk=d3edcfe347155095) — Wunderlich-Malec
-- 📍 **Location:** Collingswood, NJ, USA
-- 💰 **Salary:** $115k–$160k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Senior Scientist, DSCS Digital Technologies–Laboratory Automation, Automation Systems Engineer (Hybrid)](https://www.indeed.com/viewjob?jk=27c763eaa61912f2) — Merck
-- 📍 **Location:** Rahway, NJ, USA
-- 💰 **Salary:** $117k–$184k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Embedded Software Engineer](https://www.indeed.com/viewjob?jk=4119e8e3b7c3197a) — AeroVironment
-- 📍 **Location:** Albuquerque, NM, USA
-- 💰 **Salary:** $102k–$173k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Sr. Software Engineer I](https://www.indeed.com/viewjob?jk=195c7de8e7018de9) — North Atlantic Industries
-- 📍 **Location:** Bohemia, NY, USA
-- 💰 **Salary:** $120k–$150k/yr
+### [Senior Swift Automation Engineer](https://www.indeed.com/viewjob?jk=12b30a9f87047908) — skillFi
+- 📍 **Location:** Dover, DE, USA
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-22
 
-### [Senior Controls Engineer](https://www.indeed.com/viewjob?jk=fef5430c39908fcb) — Packaging Technologies & Inspection, LLC
-- 📍 **Location:** Hawthorne, NY, USA
+### [Firmware Engineer](https://www.indeed.com/viewjob?jk=3ffa21e2fd75b766) — Ocean Optics
+- 📍 **Location:** Orlando, FL, USA
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Electrical Engineer](https://www.indeed.com/viewjob?jk=bb5ae546c170275d) — Dometic
+- 📍 **Location:** Port Saint Lucie, FL, USA
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Manufacturing Automation Engineer](https://www.indeed.com/viewjob?jk=599460f7d72c7c37) — Lane Shark USA
+- 📍 **Location:** Pensacola, FL, USA
+- 💰 **Salary:** $57k–$68k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Systems Engineer-IT - E2](https://www.indeed.com/viewjob?jk=6403e19a2152393a) — Lockheed Martin
+- 📍 **Location:** Orlando, FL, USA
+- 💰 **Salary:** $70k–$131k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Principal Cyber Systems Engineer](https://www.indeed.com/viewjob?jk=ff4d1d727bc0c308) — Northrop Grumman
+- 📍 **Location:** Melbourne, FL, USA
+- 💰 **Salary:** $112k–$168k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Mechanical Systems Engineer III - New Glenn](https://www.indeed.com/viewjob?jk=c31d41c699be7d03) — Blue Origin
+- 📍 **Location:** FL, USA
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Systems Engineer-IT Sr - E3](https://www.indeed.com/viewjob?jk=97da0a350f14241f) — Lockheed Martin
+- 📍 **Location:** Orlando, FL, USA
+- 💰 **Salary:** $85k–$158k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Senior Systems Engineer - Security Clearance Eligibility Required](https://www.indeed.com/viewjob?jk=48bd6c762ac71673) — AVT Simulation
+- 📍 **Location:** Orlando, FL, USA
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Sr. Principal / Principal Software Engineer – VDI](https://www.indeed.com/viewjob?jk=94136322e2801e7e) — Northrop Grumman
+- 📍 **Location:** Melbourne, FL, USA
+- 💰 **Salary:** $102k–$221k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Controls Engineer](https://www.indeed.com/viewjob?jk=f7c753b485339d5b) — The KPM Group
+- 📍 **Location:** Newnan, GA, USA
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Controls Engineer](https://www.indeed.com/viewjob?jk=a6ebe717a132dfa1) — The KPM Group
+- 📍 **Location:** Atlanta, GA, USA
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Software Engineer](https://www.indeed.com/viewjob?jk=b75e929fac25edef) — Ecolab
+- 📍 **Location:** Naperville, IL, USA
+- 💰 **Salary:** $88k–$132k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-23
+
+### [Sr Embedded Software Engineer](https://www.indeed.com/viewjob?jk=8ebb4018a71e46cc) — Ecolab
+- 📍 **Location:** Naperville, IL, USA
+- 💰 **Salary:** $104k–$156k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-23
+
+### [Engineer/Principal Systems Engineer (DSP / RF Systems / RFEW)](https://www.indeed.com/viewjob?jk=01b5834c9acc1295) — Northrop Grumman
+- 📍 **Location:** Rolling Meadows, IL, USA
+- 💰 **Salary:** $90k–$168k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Junior Controls Engineer](https://www.indeed.com/viewjob?jk=440ad9f386ca31a0) — The KPM Group
+- 📍 **Location:** Bridgeview, IL, USA
+- 💰 **Salary:** $40–$45/hr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Controls & Electrical Engineering Manager](https://www.indeed.com/viewjob?jk=ff8ed8e9615d7f32) — The KPM Group
+- 📍 **Location:** Bridgeview, IL, USA
+- 💰 **Salary:** $140k–$170k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Electrical Engineering Manager 2](https://www.indeed.com/viewjob?jk=ecce72c569551aa9) — Northrop Grumman
+- 📍 **Location:** Rolling Meadows, IL, USA
+- 💰 **Salary:** $158k–$237k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Industrial Controls Engineer](https://www.indeed.com/viewjob?jk=524bd1190ea89899) — Solina Group
+- 📍 **Location:** Countryside, IL, USA
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Controls Engineer / Tech - 3rd Shift](https://www.indeed.com/viewjob?jk=bf997a4abbbfa85f) — Martinrea International
+- 📍 **Location:** North Vernon, IN, USA
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-23
+
+### [Junior Controls Engineer](https://www.indeed.com/viewjob?jk=6bf6998ee06880f1) — PITCO Engineering, LLC
+- 📍 **Location:** Lebanon, IN, USA
+- 💰 **Salary:** $65k–$80k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Lead Electrical Engineer](https://www.indeed.com/viewjob?jk=f57756296135db72) — Afflatus
+- 📍 **Location:** Davenport, IA, USA
+- 💰 **Salary:** $120k–$135k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Senior Electrical Engineering Technician - Substation](https://www.indeed.com/viewjob?jk=d2a5d1fbd37595e8) — Black & Veatch
+- 📍 **Location:** Overland Park, KS, USA
+- 💰 **Salary:** $97k–$191k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Electronic Warfare Systems Engineer](https://www.indeed.com/viewjob?jk=36249bcffec78adc) — MITRE
+- 📍 **Location:** Aberdeen, MD, USA
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Software Engineer](https://www.indeed.com/viewjob?jk=41d200630c1b4094) — The KPM Group
+- 📍 **Location:** Baltimore, MD, USA
 - 💰 **Salary:** $100k–$150k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-22
 
-### [Principal Software Engineer](https://www.indeed.com/viewjob?jk=53b6cc24ccc28c80) — Cloudflare
-- 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $220k–$317k/yr
+### [Controls Engineers- entry level](https://www.indeed.com/viewjob?jk=23f500c799caf16b) — Intralox
+- 📍 **Location:** Baltimore, MD, USA
+- 💰 **Salary:** $68k–$188k/yr
 - **Work mode:** On-site
 - 🕒 **Posted:** 2026-12-22
 
-### [Infrastructure Automation Engineer](https://www.indeed.com/viewjob?jk=dd225b74eb89723c) — oneZero Financial Systems
+### [Electrical Engineer IV – Integration & Test / EGSE](https://www.indeed.com/viewjob?jk=09a2f7a265e894b9) — Quantum Space
+- 📍 **Location:** Rockville, MD, USA
+- 💰 **Salary:** $185k–$235k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Electrical Engineer IV - Power Systems](https://www.indeed.com/viewjob?jk=5ac0567fc001cb8c) — Quantum Space
+- 📍 **Location:** Rockville, MD, USA
+- 💰 **Salary:** $185k–$235k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Controls Engineers- mid level](https://www.indeed.com/viewjob?jk=398a8c19e0aad8ab) — Intralox
+- 📍 **Location:** Baltimore, MD, USA
+- 💰 **Salary:** $68k–$188k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Systems Engineer - MBSE](https://www.indeed.com/viewjob?jk=9e945afc24c3b0b9) — Quest Defense
+- 📍 **Location:** Baltimore, MD, USA
+- 💰 **Salary:** $120k–$180k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Systems Engineer Senior Level/Senior Linux Administrator](https://www.indeed.com/viewjob?jk=89b1bce92f080528) — Integrity Technology Consultants, Inc.
+- 📍 **Location:** Laurel, MD, USA
+- 💰 **Salary:** $180k–$210k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Systems Engineer Senior Level](https://www.indeed.com/viewjob?jk=c1d1aa296ca94a03) — Integrity Technology Consultants, Inc.
+- 📍 **Location:** Laurel, MD, USA
+- 💰 **Salary:** $180k–$210k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Principal Systems Engineer](https://www.indeed.com/viewjob?jk=2ad8046bd7a8657c) — Collins Aerospace
+- 📍 **Location:** Annapolis Junction, MD, USA
+- 💰 **Salary:** $118k–$225k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Software Engineer](https://www.indeed.com/viewjob?jk=27f89d2a79ccc111) — Collins Aerospace
+- 📍 **Location:** Marlborough, MA, USA
+- 💰 **Salary:** $57k–$109k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-23
+
+### [Patriot Trainers Software Engineer](https://www.indeed.com/viewjob?jk=1fa89184f1b04bc3) — Raytheon
+- 📍 **Location:** Tewksbury, MA, USA
+- 💰 **Salary:** $69k–$131k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-23
+
+### [Embedded Electrical Engineer](https://www.indeed.com/viewjob?jk=157b948a38bf8e74) — ALTEN
+- 📍 **Location:** Boston, MA, USA
+- 💰 **Salary:** $110k–$150k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-23
+
+### [Electrical Engineer](https://www.indeed.com/viewjob?jk=151410760fdcf697) — ALTEN
+- 📍 **Location:** Boston, MA, USA
+- 💰 **Salary:** $120k–$170k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Senior Software Engineer](https://www.indeed.com/viewjob?jk=483b71db90be360e) — Brooks Automation
+- 📍 **Location:** Chelmsford, MA, USA
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [FPGA Electrical Engineer](https://www.indeed.com/viewjob?jk=1d16f2bdc712fd16) — ALTEN
+- 📍 **Location:** Boston, MA, USA
+- 💰 **Salary:** $130k–$175k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Principal Embedded Software Engineer](https://www.indeed.com/viewjob?jk=c7cb20f07c069e4c) — Draper
+- 📍 **Location:** Cambridge, MA, USA
+- 💰 **Salary:** $75k–$275k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Senior Flight Software Engineer](https://www.indeed.com/viewjob?jk=ebad0605462ac273) — Draper
+- 📍 **Location:** Cambridge, MA, USA
+- 💰 **Salary:** $62k–$275k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Principal Embedded Software Engineer](https://www.indeed.com/viewjob?jk=a7bbd84448bf1aa9) — Draper
+- 📍 **Location:** Cambridge, MA, USA
+- 💰 **Salary:** $95k–$245k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Senior Embedded Software Engineer](https://www.indeed.com/viewjob?jk=72d705a79bf73872) — Draper
+- 📍 **Location:** Cambridge, MA, USA
+- 💰 **Salary:** $82k–$220k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Staff Robotics Platform Software Engineer](https://www.indeed.com/viewjob?jk=2417da3b0acdc495) — Symbotic
+- 📍 **Location:** Wilmington, MA, USA
+- 💰 **Salary:** $144k–$211k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Software Engineer](https://www.indeed.com/viewjob?jk=8691de341a660b5f) — Brooks Automation
+- 📍 **Location:** Chelmsford, MA, USA
+- 💰 **Salary:** $132k–$195k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Principal Software Engineer](https://www.indeed.com/viewjob?jk=7c6d82687c82e6d3) — GRVTY
+- 📍 **Location:** Cambridge, MA, USA
+- 💰 **Salary:** $200k–$230k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Electrical & Test Systems Engineer-(NPI)](https://www.indeed.com/viewjob?jk=b7a30f66f15b3ea9) — Philips
+- 📍 **Location:** Cambridge, MA, USA
+- 💰 **Salary:** $96k–$172k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [QPU Software Engineer](https://www.indeed.com/viewjob?jk=488bc8a503e58560) — QuEra Computing
+- 📍 **Location:** Boston, MA, USA
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Lead Electronics Engineer - Customer Experience Center (CEC)](https://www.indeed.com/viewjob?jk=8c72ff9dd97554c0) — Advanced Energy Industries, Inc.
+- 📍 **Location:** Wilmington, MA, USA
+- 💰 **Salary:** $150k–$180k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-23
+
+### [Associate RF Systems Engineer](https://www.indeed.com/viewjob?jk=8d2761cb7cc77f4f) — MITRE
+- 📍 **Location:** Bedford, MA, USA
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Intermediate RF Systems Engineer](https://www.indeed.com/viewjob?jk=4ba0d8c08e9ddb2d) — MITRE
+- 📍 **Location:** Bedford, MA, USA
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Senior RF Systems Engineer](https://www.indeed.com/viewjob?jk=ce2dead9cf112559) — MITRE
+- 📍 **Location:** Bedford, MA, USA
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Quality Systems Engineer](https://www.indeed.com/viewjob?jk=0b02f7637d5e5b01) — Andritz
+- 📍 **Location:** Springfield, MA, USA
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Controls Engineer II](https://www.indeed.com/viewjob?jk=6bfe54c879fd1faf) — The KPM Group
+- 📍 **Location:** Wyoming, MI, USA
+- 💰 **Salary:** $80k–$100k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Electrical Engineer](https://www.indeed.com/viewjob?jk=7bfdc87cc771e0e4) — Link Engineering Company
+- 📍 **Location:** Plymouth, MI, USA
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Sr. Systems Engineer](https://www.indeed.com/viewjob?jk=9acf3dbb13daa589) — Cyber Advisors
+- 📍 **Location:** Maple Grove, MN, USA
+- 💰 **Salary:** $80k–$120k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-23
+
+### [Senior Software Engineer, PKI](https://www.indeed.com/viewjob?jk=880494d1a56c651c) — CoreWeave
+- 📍 **Location:** Livingston, NJ, USA
+- 💰 **Salary:** $153k–$204k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Software Engineer III (US)](https://www.indeed.com/viewjob?jk=318f2ba1c8c99e18) — TD
+- 📍 **Location:** Mount Laurel, NJ, USA
+- 💰 **Salary:** $101k–$152k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [R&D Electrical Engineer - Power Electronics and Energy Conversion Systems, Onsite](https://www.indeed.com/viewjob?jk=b53e8a29f4ad3488) — Sandia National Laboratories
+- 📍 **Location:** Albuquerque, NM, USA
+- 💰 **Salary:** $102k–$200k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Electronics Engineering Technologist 1/2](https://www.indeed.com/viewjob?jk=c6dda975ad23c065) — Los Alamos National Laboratory
+- 📍 **Location:** Los Alamos, NM, USA
+- 💰 **Salary:** $88k–$158k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Principal Electrical Engineer – Digital Hardware](https://www.indeed.com/viewjob?jk=cde7bc7dac2d2bfe) — The KPM Group
+- 📍 **Location:** Syracuse, NY, USA
+- 💰 **Salary:** $170k–$217k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Systems Engineer Sr - E3](https://www.indeed.com/viewjob?jk=f18053e924b465fc) — Lockheed Martin
 - 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $150k–$215k/yr
+- 💰 **Salary:** $107k–$198k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
+- 🕒 **Posted:** 2026-12-22
 
-### [Software Engineer, Generative Media AI, Apparel ML](https://www.indeed.com/viewjob?jk=c215a50f2a065994) — Google
+### [Principal Electrical Engineer](https://www.indeed.com/viewjob?jk=5dcc9e78addcfd1d) — Hidden Level
+- 📍 **Location:** Syracuse, NY, USA
+- 💰 **Salary:** $167k–$217k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Electrical Engineer](https://www.indeed.com/viewjob?jk=7258f3b886ad4440) — The KPM Group
+- 📍 **Location:** Endwell, NY, USA
+- 💰 **Salary:** $63k–$70k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Senior Electrical Engineer - Embedded Hardware](https://www.indeed.com/viewjob?jk=5ac0aed321b96a19) — The KPM Group
+- 📍 **Location:** North Syracuse, NY, USA
+- 💰 **Salary:** $140k–$160k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Controls Hardware Design Engineer II](https://www.indeed.com/viewjob?jk=eafa5a60316c4913) — PROGRESSIVE MACHINE & DESIGN
+- 📍 **Location:** Victor, NY, USA
+- 💰 **Salary:** $95k–$115k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Controls Hardware Design Engineer III](https://www.indeed.com/viewjob?jk=be1a0b867a50b206) — PROGRESSIVE MACHINE & DESIGN
+- 📍 **Location:** Victor, NY, USA
+- 💰 **Salary:** $110k–$130k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Hardware Engineer Stf - E4](https://www.indeed.com/viewjob?jk=af0dd4455796f984) — Lockheed Martin
+- 📍 **Location:** Liverpool, NY, USA
+- 💰 **Salary:** $105k–$195k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Electrical Engineer - Power](https://www.indeed.com/viewjob?jk=e55764c2c2ec1c77) — Jacobs
 - 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $147k–$210k/yr
+- 💰 **Salary:** $129k–$170k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [QA Automation Engineer](https://www.indeed.com/viewjob?jk=39d10189009dba63) — Department of Finance
+- 📍 **Location:** Manhattan, NY, USA
+- 💰 **Salary:** $115k–$130k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
+- 🕒 **Posted:** 2026-12-22
 
-### [Security Software Engineer, Application Security](https://www.indeed.com/viewjob?jk=9aa9b3b905cd3ad1) — Peloton
+### [IT Systems Engineer](https://www.indeed.com/viewjob?jk=647551c316e8728d) — InfoTrack US
 - 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $112k–$152k/yr
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-21
-
-### [Level 3 Senior IT Technician / Systems Engineer (SonicWall / UniFi / Meraki) IN PERSON](https://www.indeed.com/viewjob?jk=d0b5b2cc69635b1a) — Fisch Solutions
-- 📍 **Location:** New Windsor, NY, USA
-- 💰 **Salary:** $24–$30/hr
+- 💰 **Salary:** $120k–$140k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
+- 🕒 **Posted:** 2026-12-22
 
-### [Perimeter Security Systems Engineer](https://www.indeed.com/viewjob?jk=935961fc399202b7) — Detekion Security Systems Inc
-- 📍 **Location:** Vestal, NY, USA
-- 💰 **Salary:** $40–$60/hr
+### [Senior Electrical Engineer - Digital Hardware](https://www.indeed.com/viewjob?jk=8fa03cbad98b97e5) — The KPM Group
+- 📍 **Location:** Syracuse, NY, USA
+- 💰 **Salary:** $115k–$140k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Staff Software Engineer, Cloud Key Management Service](https://www.indeed.com/viewjob?jk=42f2dc8641433b83) — Google
+- 📍 **Location:** New York, NY, USA
+- 💰 **Salary:** $207k–$300k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
+- 🕒 **Posted:** 2026-12-22
 
-### [AI Automation Engineer – Consulting](https://www.indeed.com/viewjob?jk=8fa8ad0910d8b4b2) — FMI Corporation
+### [Automation Controls Engineer II](https://www.indeed.com/viewjob?jk=895a47f62a0a7612) — PROGRESSIVE MACHINE & DESIGN
+- 📍 **Location:** Victor, NY, USA
+- 💰 **Salary:** $100k–$120k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Automation Controls Engineer III](https://www.indeed.com/viewjob?jk=7e43c616cb7fa336) — PROGRESSIVE MACHINE & DESIGN
+- 📍 **Location:** Victor, NY, USA
+- 💰 **Salary:** $115k–$140k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Automation Controls Software Engineer II](https://www.indeed.com/viewjob?jk=c9ca5b39a6e29bd1) — PROGRESSIVE MACHINE & DESIGN
+- 📍 **Location:** Victor, NY, USA
+- 💰 **Salary:** $100k–$120k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Electrical Engineering Manager](https://www.indeed.com/viewjob?jk=34cee5369de7b35d) — Curtiss-Wright
+- 📍 **Location:** Shelby, NC, USA
+- 💰 **Salary:** $150k–$182k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-23
+
+### [Expert Systems Engineer - Methodical Games](https://www.indeed.com/viewjob?jk=15def31b0e765272) — Activision
 - 📍 **Location:** Raleigh, NC, USA
+- 💰 **Salary:** $124k–$229k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-22
 
-### [AI Automation Engineer – Investment Banking](https://www.indeed.com/viewjob?jk=8f565e4dbe6d4ada) — FMI Corporation
-- 📍 **Location:** Raleigh, NC, USA
+### [Software Engineer](https://www.indeed.com/viewjob?jk=39afd2d857c913da) — Cisco
+- 📍 **Location:** Research Triangle Park, NC, USA
+- 💰 **Salary:** $129k–$256k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-22
 
-### [Senior Discrete Power Electronics Engineer](https://www.indeed.com/viewjob?jk=b4eb0be050c69908) — Aegis Power Systems
-- 📍 **Location:** Murphy, NC, USA
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Director of Production Engineering (Reliability Platform Engineering)](https://www.indeed.com/viewjob?jk=bf3a9189fca5f050) — Toshiba Global Commerce Solutions
-- 📍 **Location:** Durham, NC, USA
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-21
-
-### [Controls Engineer - Data Center Operations](https://www.indeed.com/viewjob?jk=47f24b9628a4d7cc) — Applied Digital
-- 📍 **Location:** Center, ND, USA
+### [Controls Automation Engineer](https://www.indeed.com/viewjob?jk=708040abc7ee3ff2) — Winland Foods
+- 📍 **Location:** Grand Forks, ND, USA
+- 💰 **Salary:** $73k–$120k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-22
 
-### [Software Engineering Lead](https://www.indeed.com/viewjob?jk=dafc96fccca2f6df) — IGS
+### [Software Engineer](https://www.indeed.com/viewjob?jk=e8c780ef278b2764) — Quest Defense
+- 📍 **Location:** Dayton, OH, USA
+- 💰 **Salary:** $120k–$160k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Software Engineering Lead](https://www.indeed.com/viewjob?jk=2709b247140a3e34) — IGS
 - 📍 **Location:** Dublin, OH, USA
 - 💰 **Salary:** $111k–$177k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
+- 🕒 **Posted:** 2026-12-22
 
-### [Mechatronics Engineer](https://www.indeed.com/viewjob?jk=d974d4199e1c052f) — Ultra Tech Machinery Inc.
-- 📍 **Location:** Cuyahoga Falls, OH, USA
-- 💰 **Salary:** $27–$38/hr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Model Based Systems Engineer](https://www.indeed.com/viewjob?jk=021e17fae1d34587) — SAIC
-- 📍 **Location:** OK, USA
-- 💰 **Salary:** $140k–$180k/yr
+### [Avionics Development Systems Engineer](https://www.indeed.com/viewjob?jk=045eb3caf657a353) — MITRE
+- 📍 **Location:** Wright-Patterson AFB, OH, USA
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-22
 
-### [Software Engineer 4](https://www.indeed.com/viewjob?jk=89c3b4cf2336a61b) — Insitu
-- 📍 **Location:** Hood River, OR, USA
-- 💰 **Salary:** $129k–$178k/yr
+### [Automation Engineer](https://www.indeed.com/viewjob?jk=3d464e6babb3396b) — Sofidel America
+- 📍 **Location:** Circleville, OH, USA
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Electrical Controls Engineer](https://www.indeed.com/viewjob?jk=6e2f8630bd39bfb0) — Innovative Handling
+- 📍 **Location:** Sylvania, OH, USA
+- 💰 **Salary:** $70k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-22
 
-### [Controls Engineer - Renewable Solutions](https://www.indeed.com/viewjob?jk=cba381b4d1a92672) — Emerson
-- 📍 **Location:** Pittsburgh, PA, USA
+### [Controls Engineer](https://www.indeed.com/viewjob?jk=26e6e5f41422a2c6) — The KPM Group
+- 📍 **Location:** Marion, OH, USA
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Hardware Engineer](https://www.indeed.com/viewjob?jk=0d244de01893f482) — Leidos
+- 📍 **Location:** Dayton, OH, USA
+- 💰 **Salary:** $111k–$201k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-22
 
-### [AI Automation & IT Systems Engineer](https://www.indeed.com/viewjob?jk=7184ea861565bddd) — Absolute Repairs & Remodeling
-- 📍 **Location:** West Chester, PA, USA
-- 💰 **Salary:** $78k–$126k/yr
+### [Engineer I Electrical & Electronics Engineering IX](https://www.indeed.com/viewjob?jk=3abe15018484d365) — Vertiv
+- 📍 **Location:** Westerville, OH, USA
 - **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
+- 🕒 **Posted:** 2026-12-22
 
-### [Senior Systems Engineer, Virtualization](https://www.indeed.com/viewjob?jk=9896ec393b24e42b) — LPL Financial
-- 📍 **Location:** Fort Mill, SC, USA
-- 💰 **Salary:** $105k–$175k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Sr. Electrical Engineer](https://www.indeed.com/viewjob?jk=4f964d846a1f1a0a) — Hargrove Engineers + Constructors
-- 📍 **Location:** Greenville, SC, USA
-- 💰 **Salary:** $155k–$185k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Sr. Electrical Engineer](https://www.indeed.com/viewjob?jk=c1b50139eddf7256) — Hargrove Engineers + Constructors
-- 📍 **Location:** Greenville, SC, USA
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Model Based Systems Engineer](https://www.indeed.com/viewjob?jk=54c59926f4f68c0a) — SAIC
-- 📍 **Location:** TN, USA
-- 💰 **Salary:** $140k–$180k/yr
+### [Senior Controls Engineer](https://www.indeed.com/viewjob?jk=0b6ebbd3a8003d10) — Avery Dennison
+- 📍 **Location:** Painesville, OH, USA
+- 💰 **Salary:** $101k–$141k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-22
 
-### [Project Sunrise Orbital Data Center (ODC) - GN&C Flight Software Engineer III](https://www.indeed.com/viewjob?jk=135a9a4136763adf) — Blue Origin
-- 📍 **Location:** Hutto, TX, USA
-- 💰 **Salary:** $151k–$231k/yr
+### [Manufacturing Systems Engineer III - Senior Engineer](https://www.indeed.com/viewjob?jk=65911f318978f77f) — The KPM Group
+- 📍 **Location:** Columbus, OH, USA
+- 💰 **Salary:** $85k–$105k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [iOS Software Engineer](https://www.indeed.com/viewjob?jk=3d4e0182d89be42c) — Leidos
+- 📍 **Location:** Oklahoma City, OK, USA
+- 💰 **Salary:** $90k–$162k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-22
 
-### [Senior Software Engineer](https://www.indeed.com/viewjob?jk=dffba147e8254cdf) — Espy
+### [Systems Engineer](https://www.indeed.com/viewjob?jk=44b296e114e92529) — Martin's Famous Pastry Shoppe, Inc.
+- 📍 **Location:** Chambersburg, PA, USA
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Software Engineer Sr Stf - Level 5](https://www.indeed.com/viewjob?jk=6e963f177c635f6c) — Lockheed Martin
+- 📍 **Location:** King of Prussia, PA, USA
+- 💰 **Salary:** $167k–$310k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Monitoring and observability - US region - Software Engineer](https://www.indeed.com/viewjob?jk=776ccc298e7988b4) — Unisys
+- 📍 **Location:** PA, USA
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [PLC Controls Engineer](https://www.indeed.com/viewjob?jk=a5f6ed53702bcc99) — Ingenics Corporation
+- 📍 **Location:** Spartanburg, SC, USA
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Electrical Engineer (Manufacturing Engineering)](https://www.indeed.com/viewjob?jk=3e8de353eb134aac) — EPC Power Corp.
+- 📍 **Location:** Fountain Inn, SC, USA
+- 💰 **Salary:** $100k–$112k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-23
+
+### [Senior Endpoint Systems Engineer](https://www.indeed.com/viewjob?jk=e377d09e1626ee48) — Zappsec
+- 📍 **Location:** Dallas, SD, USA
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-23
+
+### [Software Engineer](https://www.indeed.com/viewjob?jk=63429293588d1e48) — Scientific Energy Research Consortium
+- 📍 **Location:** Nashville, TN, USA
+- 💰 **Salary:** $10k/yr
+- **Work mode:** On-site
+- **Job type:** contract
+- 🕒 **Posted:** 2026-12-22
+
+### [Electrical Engineer](https://www.indeed.com/viewjob?jk=607e9d829c83d775) — Apogee
+- 📍 **Location:** Mc Donald, TN, USA
+- 💰 **Salary:** $115k–$140k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [IT Systems Engineer](https://www.indeed.com/viewjob?jk=690f9340d5f2e295) — Forefront Solutions
+- 📍 **Location:** Clarksville, TN, USA
+- 💰 **Salary:** $59k–$65k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Electrical Engineer (Plant Maintenance)](https://www.indeed.com/viewjob?jk=8cda47f9fa41886d) — The KPM Group
+- 📍 **Location:** Dandridge, TN, USA
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [ServiceNow - Sr. Software Engineer](https://www.indeed.com/viewjob?jk=219e6799c8446fb0) — Unum
+- 📍 **Location:** Chattanooga, TN, USA
+- 💰 **Salary:** $89k–$184k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Senior Robot Platform Software Engineer](https://www.indeed.com/viewjob?jk=f69252c36b685768) — Apptronik
+- 📍 **Location:** Austin, TX, USA
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-23
+
+### [Principal Software Engineer- Seismic](https://www.indeed.com/viewjob?jk=9c4602f9621d8ddc) — GEOSPACE TECHNOLOGIES CORPORATION GROUP
+- 📍 **Location:** Houston, TX, USA
+- 💰 **Salary:** $150–$200/day
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-23
+
+### [Robotics Software Engineer - Guidance & Controls](https://www.indeed.com/viewjob?jk=0eca28fbb0aa74aa) — Saronic Technologies
 - 📍 **Location:** Austin, TX, USA
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-22
+- 🕒 **Posted:** 2026-12-23
 
-### [Firmware and Product Security Technical Lead](https://www.indeed.com/viewjob?jk=fcf37af768e89678) — Inogen
-- 📍 **Location:** Plano, TX, USA
-- 💰 **Salary:** $145k–$185k/yr
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-22
-
-### [Flight Controls Engineer](https://www.indeed.com/viewjob?jk=fb0dc653c10d2593) — Bell Textron Inc.
-- 📍 **Location:** Fort Worth, TX, USA
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-22
-
-### [Systems Engineer for Diving and Harbor Applications](https://www.indeed.com/viewjob?jk=7975488ede6eeb41) — University of Texas at Austin
-- 📍 **Location:** Austin, TX, USA
-- 💰 **Salary:** $104k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Electrical Engineer](https://www.indeed.com/viewjob?jk=3278565c389361d8) — Oem, Inc.
+### [Electronics and Firmware Engineer (Mid/Senior)](https://www.indeed.com/viewjob?jk=15bce08c91174249) — Xenex Disinfection Services
 - 📍 **Location:** San Antonio, TX, USA
-- 💰 **Salary:** $75k–$117k/yr
+- 💰 **Salary:** $100k–$125k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
+- 🕒 **Posted:** 2026-12-23
 
-### [Controls Engineer I / Electrical Engineer I](https://www.indeed.com/viewjob?jk=03b4226f7ca9d749) — Communications & Power Industries (CPI)
-- 📍 **Location:** Plano, TX, USA
+### [Mechanical/Electrical Engineer - PCB Fabrication & Product Development](https://www.indeed.com/viewjob?jk=cec864504fe3ea34) — Ludlum Measurement, Inc (VPI Technology, ADIT, Eljen, WTM, Protean Instr)
+- 📍 **Location:** Sweetwater, TX, USA
 - **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-21
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-23
 
-### [Electrical Engineer – Mission Critical, Power Distribution SME](https://www.indeed.com/viewjob?jk=a75233a8ec9db91c) — Salas O'Brien
-- 📍 **Location:** Houston, TX, USA
-- 💰 **Salary:** $100k–$170k/yr
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-21
-
-### [Systems Engineer - Docking (R0178961) (A)](https://www.indeed.com/viewjob?jk=60fbaf0d0bc932c9) — Aerodyne Industries, LLC
-- 📍 **Location:** Houston, TX, USA
-- 💰 **Salary:** $84k/yr
+### [Software Engineer](https://www.indeed.com/viewjob?jk=77bddb240ea63005) — Quest Defense
+- 📍 **Location:** Dallas, TX, USA
+- 💰 **Salary:** $120k–$160k/yr
 - **Work mode:** On-site
 - 🕒 **Posted:** 2026-12-22
 
-### [Principal Software Engineer](https://www.indeed.com/viewjob?jk=0e1a73befe991c7f) — Cloudflare
-- 📍 **Location:** Austin, TX, USA
-- 💰 **Salary:** $220k–$317k/yr
+### [Senior Edge Software Engineer](https://www.indeed.com/viewjob?jk=df17a31cb037f0ab) — TAE Power Solutions
+- 📍 **Location:** Houston, TX, USA
 - **Work mode:** On-site
+- **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-22
 
-### [Software Engineer](https://www.indeed.com/viewjob?jk=85bbd693b865d0e7) — Cain Watters & Associates
-- 📍 **Location:** Frisco, TX, USA
-- 💰 **Salary:** $140k–$150k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [NASA Spacecraft Guidance, Navigation, and Control (GNC) Systems Engineer](https://www.indeed.com/viewjob?jk=8cf822edef1cd07c) — CACI International
-- 📍 **Location:** Houston, TX, USA
-- 💰 **Salary:** $76k–$156k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Mgr, PCBA Manufacturing Process Quality and Engineering, Hardware Engineering Services - Manufacturing](https://www.indeed.com/viewjob?jk=a621135338602c0b) — Amazon.com
+### [Senior Staff Engineer, GPU RTL Firmware](https://www.indeed.com/viewjob?jk=b83e9d9e18cbff00) — Samsung Electronics
 - 📍 **Location:** Austin, TX, USA
-- 💰 **Salary:** $175k–$237k/yr
+- 💰 **Salary:** $180k–$270k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
+- 🕒 **Posted:** 2026-12-23
 
-### [Systems Engineer Stf - E4](https://www.indeed.com/viewjob?jk=38496602ff4db784) — Lockheed Martin
+### [Robotics Engineer - Humanoid Sim-to-Real](https://www.indeed.com/viewjob?jk=394c1ba56a5d01ec) — Apptronik
+- 📍 **Location:** Austin, TX, USA
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-23
+
+### [Systems Engineering Asc Mgr - L4](https://www.indeed.com/viewjob?jk=be9b3754b2d8330d) — Lockheed Martin
 - 📍 **Location:** Fort Worth, TX, USA
 - 💰 **Salary:** $105k–$195k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
+- 🕒 **Posted:** 2026-12-22
 
-### [Electrical Engineer - II](https://www.indeed.com/viewjob?jk=918d36b3d4da5fcf) — Comanche Gas Solutions
-- 📍 **Location:** Abilene, TX, USA
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Senior Software Engineer](https://www.indeed.com/viewjob?jk=58573b7e40ff52e7) — Cain Watters & Associates
-- 📍 **Location:** Frisco, TX, USA
-- 💰 **Salary:** $165k–$180k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Software Engineer V](https://www.indeed.com/viewjob?jk=241450312eac704e) — Applied Materials
+### [Security Software Engineer, Detection & Response](https://www.indeed.com/viewjob?jk=3c365e7ed8f46176) — Fluidstack
 - 📍 **Location:** Austin, TX, USA
-- 💰 **Salary:** $180k–$248k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Sr. Software Engineer- AI and PHP](https://www.indeed.com/viewjob?jk=5e6c6414da841600) — Ensora Health
-- 📍 **Location:** Tyler, TX, USA
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Software Engineer, Identity Resolution](https://www.indeed.com/viewjob?jk=6872a8fe08aac2ad) — Verisoul
-- 📍 **Location:** Austin, TX, USA
-- 💰 **Salary:** $160k–$250k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Senior Electrical Engineer](https://www.indeed.com/viewjob?jk=4fbee5ebad234118) — Valar Atomics
-- 📍 **Location:** Orangeville, UT, USA
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-21
-
-### [Senior Electrical Engineer](https://www.indeed.com/viewjob?jk=949e5e1d30d909aa) — Valar Atomics
-- 📍 **Location:** Price, UT, USA
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-21
-
-### [Electrical Engineer, Journeyman](https://www.indeed.com/viewjob?jk=c70f1991a8f6c0ac) — DCS Corp
-- 📍 **Location:** Ogden, UT, USA
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-21
-
-### [Systems Engineer - Test & Operational Readiness](https://www.indeed.com/viewjob?jk=c5cd72a8a3b033ad) — Fusion Innovation
-- 📍 **Location:** McLean, VA, USA
-- 💰 **Salary:** $100k–$215k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Systems Engineer - Operational Software Analysis](https://www.indeed.com/viewjob?jk=567f594106d583dd) — Fusion Innovation
-- 📍 **Location:** McLean, VA, USA
-- 💰 **Salary:** $100k–$215k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Systems/Software Engineer — Human Systems Integration & System Safety](https://www.indeed.com/viewjob?jk=9fed5743ba825fce) — GRVTY
-- 📍 **Location:** Sterling, VA, USA
-- 💰 **Salary:** $160k–$210k/yr
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-21
-
-### [Systems Engineer - Code Analysis & Verification](https://www.indeed.com/viewjob?jk=7cb4fbacdee3840a) — Fusion Innovation
-- 📍 **Location:** McLean, VA, USA
-- 💰 **Salary:** $100k–$215k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Systems Engineer - Design Process Reverse Engineering](https://www.indeed.com/viewjob?jk=6c6e2436a0c965d2) — Fusion Innovation
-- 📍 **Location:** McLean, VA, USA
-- 💰 **Salary:** $100k–$215k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Model Based Systems Engineer](https://www.indeed.com/viewjob?jk=577398e4874a6eab) — SAIC
-- 📍 **Location:** Virginia Beach, VA, USA
-- 💰 **Salary:** $140k–$180k/yr
+- 💰 **Salary:** $224k–$275k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-22
 
-### [Test Automation Engineer](https://www.indeed.com/viewjob?jk=7a55f31a8c870eb2) — Accenture Federal Services
-- 📍 **Location:** Fairfax, VA, USA
-- 💰 **Salary:** $94k–$179k/yr
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-21
-
-### [Senior Communications & RF Payload Systems Engineer – Pathfinder Space Missions](https://www.indeed.com/viewjob?jk=20762a61b21e21b3) — The Aerospace Corporation
-- 📍 **Location:** Chantilly, VA, USA
-- 💰 **Salary:** $176k–$265k/yr
+### [Senior Business Systems Engineer - Logistics, Trade & Warehouse Systems](https://www.indeed.com/viewjob?jk=ecf39573ab80bcbf) — CoreWeave
+- 📍 **Location:** Dallas, TX, USA
+- 💰 **Salary:** $164k–$220k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
+- 🕒 **Posted:** 2026-12-22
 
-### [Software Engineer, Front-End Systems](https://www.indeed.com/viewjob?jk=cb0078157fc029cc) — Tepa Companies
-- 📍 **Location:** Alexandria, VA, USA
+### [Systems Engineer - MBSE](https://www.indeed.com/viewjob?jk=462d3470fd14ed73) — Quest Defense
+- 📍 **Location:** Dallas, TX, USA
+- 💰 **Salary:** $120k–$180k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Senior Facilities Controls Engineer, T1 WTR](https://www.indeed.com/viewjob?jk=d5e678c772117649) — Samsung Electronics
+- 📍 **Location:** Taylor, TX, USA
+- 💰 **Salary:** $106k–$145k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-23
+
+### [Electrical Engineer with 3-5 Years Experience](https://www.indeed.com/viewjob?jk=15c0f9ce9760bc0d) — Ludlum Measurement, Inc (VPI Technology, ADIT, Eljen, WTM, Protean Instr)
+- 📍 **Location:** Draper, UT, USA
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Senior Electrical Engineer](https://www.indeed.com/viewjob?jk=ea22cf52169101d5) — Ludlum Measurement, Inc (VPI Technology, ADIT, Eljen, WTM, Protean Instr)
+- 📍 **Location:** Draper, UT, USA
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Sentinel - Principal/Sr Principal Systems Engineer](https://www.indeed.com/viewjob?jk=1633e27a382311aa) — Northrop Grumman
+- 📍 **Location:** Roy, UT, USA
+- 💰 **Salary:** $102k–$191k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Sr Principal Systems Engineer - Fulgurite Specialty Reliability](https://www.indeed.com/viewjob?jk=2bb7f4f8b4eadc13) — Northrop Grumman
+- 📍 **Location:** Roy, UT, USA
+- 💰 **Salary:** $127k–$191k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Software Engineer – Machine Control Software in Williston, VT | SUSS MicroTec Inc.](https://www.indeed.com/viewjob?jk=143f033d160696fd) — SUSS MicroTec
+- 📍 **Location:** Williston, VT, USA
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Electrical Engineer (m/f/d) – Williston, VT | SUSS MicroTec Inc.](https://www.indeed.com/viewjob?jk=14c5c9cce9f02e2f) — SUSS MicroTec
+- 📍 **Location:** Williston, VT, USA
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Principal Embedded Software Engineer](https://www.indeed.com/viewjob?jk=a516dc78437f0d4c) — Rocket Lab USA
+- 📍 **Location:** Chantilly, VA, USA
+- 💰 **Salary:** $143k–$215k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-23
+
+### [Lead Embedded Software Engineer](https://www.indeed.com/viewjob?jk=0a09231d0c85f10f) — STR
+- 📍 **Location:** Arlington, VA, USA
+- 💰 **Salary:** $174k–$225k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Electrical Engineer](https://www.indeed.com/viewjob?jk=6499fffe082ea19b) — STR
+- 📍 **Location:** Arlington, VA, USA
 - 💰 **Salary:** $110k–$140k/yr
 - **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
+- **Job type:** fulltime, internship
+- 🕒 **Posted:** 2026-12-22
 
-### [Mid Systems Engineer](https://www.indeed.com/viewjob?jk=53b9c9362376bf53) — Strategic ACI
-- 📍 **Location:** Chantilly, VA, USA
-- 💰 **Salary:** $138k/yr
+### [Principal Systems Engineer (Onsite)](https://www.indeed.com/viewjob?jk=c00b2ea3629eb40f) — Raytheon
+- 📍 **Location:** Alexandria, VA, USA
+- 💰 **Salary:** $118k–$225k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
+- 🕒 **Posted:** 2026-12-23
 
-### [Principal Software Engineer – TeraWave RF and Optical Systems](https://www.indeed.com/viewjob?jk=9de364f3e091b03f) — Blue Origin
-- 📍 **Location:** Seattle, WA, USA
-- 💰 **Salary:** $231k–$323k/yr
+### [Software Engineer II – Training System Software (Onsite)](https://www.indeed.com/viewjob?jk=9fd2474d7131021b) — Collins Aerospace
+- 📍 **Location:** Sterling, VA, USA
+- 💰 **Salary:** $76k–$144k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-22
 
-### [Firmware Engineer (contract)](https://www.indeed.com/viewjob?jk=a24d14cf31efe169) — Microsoft
+### [Lead R&V Systems Engineer - Level 5](https://www.indeed.com/viewjob?jk=e6163971aed8ed79) — Northrop Grumman
+- 📍 **Location:** Dulles, VA, USA
+- 💰 **Salary:** $184k–$275k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Systems Engineer](https://www.indeed.com/viewjob?jk=83d4136ea21ed023) — Core4ce
+- 📍 **Location:** Springfield, VA, USA
+- 💰 **Salary:** $150k–$190k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Sr. Systems Engineer – VMware & Nutanix](https://www.indeed.com/viewjob?jk=3eaecc01614ed0f8) — Amentum
+- 📍 **Location:** Warrenton, VA, USA
+- 💰 **Salary:** $170k–$200k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Systems Engineer Asc - E1](https://www.indeed.com/viewjob?jk=cb4febefab60f5a7) — Lockheed Martin
+- 📍 **Location:** Manassas, VA, USA
+- 💰 **Salary:** $66k–$122k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Systems Engineer (Senior)](https://www.indeed.com/viewjob?jk=5ae500d77f0324e4) — BAE Systems USA
+- 📍 **Location:** Herndon, VA, USA
+- 💰 **Salary:** $133k–$226k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Electrical Engineer, Amazon Leo Optical Inter-Satellite Link](https://www.indeed.com/viewjob?jk=5c395ebd6a2fa976) — Amazon.com
 - 📍 **Location:** Redmond, WA, USA
-- 💰 **Salary:** $56–$63.50/hr
+- 💰 **Salary:** $97k–$160k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Hardware Engineer](https://www.indeed.com/viewjob?jk=3e6343340f175f7d) — Schweitzer Engineering Laboratories
+- 📍 **Location:** Pullman, WA, USA
+- 💰 **Salary:** $82k–$162k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-23
+
+### [Senior Electronics Engineer](https://www.indeed.com/viewjob?jk=f4876870d6c6aa53) — KeyTronic Corporation
+- 📍 **Location:** Spokane Valley, WA, USA
+- 💰 **Salary:** $95k–$110k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-23
+
+### [Senior Embedded Engineer](https://www.indeed.com/viewjob?jk=3a53f7c785a6c7f9) — Second Order Effects
+- 📍 **Location:** Redmond, WA, USA
+- 💰 **Salary:** $145k–$185k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Compute Runtime Software Engineer](https://www.indeed.com/viewjob?jk=40815f351a1c9579) — Apple
+- 📍 **Location:** Seattle, WA, USA
+- 💰 **Salary:** $175k–$308k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-23
+
+### [Electrical Engineer - Electrical & Controls III](https://www.indeed.com/viewjob?jk=abdb16b112e4ad41) — Blue Origin
+- 📍 **Location:** Seattle, WA, USA
+- 💰 **Salary:** $131k–$183k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Electrical Engineer, Assistant - Generation](https://www.indeed.com/viewjob?jk=566d4e6ed8d71367) — City of Seattle
+- 📍 **Location:** Seattle, WA, USA
+- 💰 **Salary:** $49.16–$53.15/hr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-23
+
+### [Senior Software Engineer](https://www.indeed.com/viewjob?jk=40d8b6b08939a8d0) — Microsoft
+- 📍 **Location:** Redmond, WA, USA
+- 💰 **Salary:** $120k–$261k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Manager - Electronics Engineering](https://www.indeed.com/viewjob?jk=65a97ad3118af39c) — Kohler Co.
+- 📍 **Location:** Kohler, WI, USA
+- 💰 **Salary:** $156k–$233k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-22
+
+### [Commissioning & Controls Engineer–Custom Robotics & Automation (65% Travel)](https://www.indeed.com/viewjob?jk=50e179c47b5e5d39) — The KPM Group
+- 📍 **Location:** Milwaukee, WI, USA
+- 💰 **Salary:** $59/hr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Electrical Design & Controls Engineer – PLC/HMI, Robotics & Schematics](https://www.indeed.com/viewjob?jk=71185f965b9366bb) — The KPM Group
+- 📍 **Location:** Oak Creek, WI, USA
+- 💰 **Salary:** $120k–$130k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Senior ABB Robotics & PLC Automation Engineer](https://www.indeed.com/viewjob?jk=fc00ec6a4d03879e) — The KPM Group
+- 📍 **Location:** Waukesha, WI, USA
+- 💰 **Salary:** $120k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Robotics & Controls Engineer – Turnkey Systems Integration (Senior Level)](https://www.indeed.com/viewjob?jk=c71568d2dde1e661) — The KPM Group
+- 📍 **Location:** Milwaukee, WI, USA
+- 💰 **Salary:** $40–$50/hr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Automation & Controls Software Engineer – Rockwell PLCs & Servo Motion](https://www.indeed.com/viewjob?jk=94ea6b60289ac8c1) — The KPM Group
+- 📍 **Location:** Germantown, WI, USA
+- 💰 **Salary:** $75k–$110k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-22
+
+### [Automation Controls Engineer – Allen-Bradley, Siemens & SCADA](https://www.indeed.com/viewjob?jk=d8c6a13e2db2795d) — The KPM Group
+- 📍 **Location:** Brown Deer, WI, USA
+- 💰 **Salary:** $40/hr
 - **Work mode:** On-site
 - **Job type:** contract
-- 🕒 **Posted:** 2026-12-21
+- 🕒 **Posted:** 2026-12-22
 
-### [Sr. Technical Program Manager – Server Hardware Engineering, AWS Mainstream Compute](https://www.indeed.com/viewjob?jk=6a272f8db099e1de) — Amazon.com
-- 📍 **Location:** Seattle, WA, USA
-- 💰 **Salary:** $149k–$231k/yr
+### [IT Systems Engineer Carter - Wabeno, WI](https://www.indeed.com/viewjob?jk=5c02bcbb3528f2d4) — Potawatomi Hotel & Casino
+- 📍 **Location:** Wabeno, WI, USA
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-23
+
+### [Systems Engineer I](https://www.indeed.com/viewjob?jk=e669a36a3e858e66) — Beacon Technologies
+- 📍 **Location:** Madison, WI, USA
+- 💰 **Salary:** $30–$35/hr
+- **Work mode:** On-site
+- **Job type:** contract
+- 🕒 **Posted:** 2026-12-22
+
+### [Electronics Engineering Technician IV](https://www.indeed.com/viewjob?jk=41b945055001b70d) — Kohler Co.
+- 📍 **Location:** Kohler, WI, USA
+- 💰 **Salary:** $30.30–$45.45/hr
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-22
 
-### [Principal Software Engineer](https://www.indeed.com/viewjob?jk=9d6dff80d01a25fa) — Cloudflare
-- 📍 **Location:** Seattle, WA, USA
-- 💰 **Salary:** $220k–$317k/yr
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-22
-
-### [Software Engineer, Generative Media AI, Apparel ML](https://www.indeed.com/viewjob?jk=458777c5bcbf5e79) — Google
-- 📍 **Location:** Seattle, WA, USA
-- 💰 **Salary:** $147k–$210k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Director, Software Engineering (Carbon)](https://www.indeed.com/viewjob?jk=63116301240438c8) — Anduril
-- 📍 **Location:** Bellevue, WA, USA
-- 💰 **Salary:** $260k–$345k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Systems Engineer II](https://www.indeed.com/viewjob?jk=7fa4b1f10c510f71) — Honeywell Aerospace
-- 📍 **Location:** Redmond, WA, USA
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Automation Engineer](https://www.indeed.com/viewjob?jk=693418a3f3879dc1) — MRPC
-- 📍 **Location:** Butler, WI, USA
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Systems Engineer, Sr.](https://www.indeed.com/viewjob?jk=c76fbf2e18c56fd9) — Logistics Systems Incorporated
+### [Electrical Engineer](https://www.indeed.com/viewjob?jk=63c2c3cd6b8de8bc) — STR
 - 📍 **Location:** Washington, DC, USA
-- 💰 **Salary:** $95k–$115k/yr
+- 💰 **Salary:** $110k–$140k/yr
 - **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-22
-
-### [Model Based Systems Engineer](https://www.indeed.com/viewjob?jk=66217869db4fca40) — SAIC
-- 📍 **Location:** Washington, DC, USA
-- 💰 **Salary:** $140k–$180k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-22
-
-### [Software Engineer](https://www.indeed.com/viewjob?jk=ecc08382b87a953d) — Telos Corporation
-- 📍 **Location:** Ashburn, VA, USA
-- 💰 **Salary:** $96k–$120k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-22
-
-### [Senior Systems Engineer, USAF](https://www.indeed.com/viewjob?jk=4d5106034725c657) — Anduril
-- 📍 **Location:** Washington, DC, USA
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Senior Systems Engineer - TS/SCI with Polygraph](https://www.indeed.com/viewjob?jk=3704e22fd8d59d8e) — General Dynamics Information Technology
-- 📍 **Location:** Washington, DC, USA
-- 💰 **Salary:** $134k–$181k/yr
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-21
-
-### [IT Software Engineer (Tech Force Dec 26)](https://www.indeed.com/viewjob?jk=aa1466972a6bc522) — U.S. Office of Personnel Management
-- 📍 **Location:** Washington, DC, USA
-- 💰 **Salary:** $126k–$197k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
-
-### [Senior Software Engineer (Offensive Security)](https://www.indeed.com/viewjob?jk=8dc8db9a5f59ce1b) — Phyle
-- 📍 **Location:** Washington, DC, USA
-- 💰 **Salary:** $150k–$215k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
+- **Job type:** fulltime, internship
 - 🕒 **Posted:** 2026-12-22
